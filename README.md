@@ -16,6 +16,10 @@ A sibling of
 covers ClinVar variants on predicted interfaces. Once deployed, the site will be
 at <https://cmdcolin.github.io/isoform-explorer/>.
 
+How it sits among other isoform and splicing resources (DoChaP, DIGGER,
+APPRIS, ExonSkipDB, isoform.io and more) is on its
+[Comparison](https://cmdcolin.github.io/isoform-explorer/comparison/) page.
+
 - [docs/running.md](docs/running.md): building the data and the site.
 - [agent-docs/ARCHITECTURE.md](agent-docs/ARCHITECTURE.md): what the site is
   for, the one question every page answers, and a map to the rest of the agent

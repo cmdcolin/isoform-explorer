@@ -1137,3 +1137,37 @@ a.chip {
   margin-top: 2px;
   font-size: 13px;
 }
+
+@media (max-width: 640px) {
+  .comparison thead {
+    display: none;
+  }
+
+  .comparison tr,
+  .comparison td {
+    display: block;
+  }
+
+  .comparison td {
+    min-width: 0;
+    padding: 2px 10px;
+  }
+
+  .comparison td:first-child {
+    padding-top: 12px;
+  }
+
+  .comparison td:last-child {
+    padding-bottom: 12px;
+  }
+
+  .comparison td[data-label]::before {
+    content: attr(data-label) ': ';
+    font-weight: 600;
+    color: var(--text-2);
+  }
+
+  .comparison td.muted {
+    display: none;
+  }
+}

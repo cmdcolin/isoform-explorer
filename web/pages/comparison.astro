@@ -151,7 +151,7 @@ const resources: Resource[] = [
 ]
 
 const COLUMNS = ['Input', 'Protein', 'Structure', 'Genome'] as const
-const cells = (r: Resource) => [r.input, r.protein, r.structure, r.genome]
+const cells = (r: Resource) => [r.input, r.protein, r.structure, r.genome].map((text, i) => ({ label: COLUMNS[i], text }))
 ---
 
 <Layout
@@ -166,6 +166,8 @@ const cells = (r: Resource) => [r.input, r.protein, r.structure, r.genome]
     reviewed human entry that describes an isoform, and by model confidence and predicted partner interface where
     AlphaFold DB has the models.
   </p>
+
+  <p class="muted">Each row checked against its paper and site in December 2026.</p>
 
   <div class="table-wrap">
     <table class="comparison">
@@ -187,8 +189,10 @@ const cells = (r: Resource) => [r.input, r.protein, r.structure, r.genome]
                   {r.site && <a href={r.site.url}>{r.site.label}</a>}
                 </div>
               </td>
-              {cells(r).map(c => (
-                <td class={c === '—' ? 'muted' : undefined}>{c}</td>
+              {cells(r).map(({ label, text }) => (
+                <td data-label={label} class={text === '—' ? 'muted' : undefined}>
+                  {text}
+                </td>
               ))}
             </tr>
           ))
