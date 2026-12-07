@@ -8,11 +8,14 @@ description:
   helices.'
 hero: './heroes/signal-peptide.jpg'
 heroAlt:
-  'Two drawings of PAR3 (F2RL2) crossing the membrane seven times. On the left,
-  the canonical protein’s tail outside the cell starts with the signal peptide,
-  residues 1–21, in orange, then the propeptide, 22–38, in blue. On the right,
-  isoform 2 has the same seven helices and loops, but residues 1–22 are a dashed
-  orange outline and its chain starts at residue 23.'
+  'The start of PAR3 (F2RL2) outside the cell, up to its first transmembrane
+  helix, drawn twice. Above, the canonical chain begins with residues 1–22 in
+  orange, under brackets for the signal peptide, 1–21, and the propeptide,
+  22–38; a tick marks the thrombin site between 38 and 39, and the chain enters
+  the membrane as helix 1, 95–120, followed by six more helices. Below, isoform
+  2 has a dashed orange outline where residues 1–22 would be and starts at
+  residue 23, keeping the rest of the propeptide, the thrombin site and helix 1.
+  A note says isoform 2 is drawn on the canonical’s UniProt topology.'
 ---
 
 import Html from '../../components/Html.astro'
@@ -31,9 +34,10 @@ tail outside the cell between residues 38 and 39, and UniProt annotates residues
 22–38 as a propeptide removed for receptor activation. Ahead of the propeptide,
 residues 1–21 are a signal peptide.
 
-The drawing above lays PAR3 across the membrane from UniProt's topology
-features, once for the canonical protein and once for isoform 2. The gene page
-sums up isoform {s.isoform.accession} in one sentence:
+The drawing above shows PAR3 from residue 1 to its first transmembrane helix,
+from UniProt's features, once for the canonical protein and once for isoform 2.
+The topology is UniProt's for the canonical sequence, and isoform 2 is drawn on
+it. The gene page sums up isoform {s.isoform.accession} in one sentence:
 
 > {s.answer}
 

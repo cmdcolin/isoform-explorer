@@ -1,26 +1,24 @@
 import { expect, test } from 'vitest'
 
-import type { Feature } from '../../src/types.ts'
-import { chainPoints } from './topology.ts'
+import { gene } from './data.ts'
+import { nTerminusFigure } from './topology.ts'
 
-const helix = (start: number, end: number): Feature => ({
-  type: 'Transmembrane',
-  start,
-  end,
-  description: 'Helical',
+const record = gene('F2RL2')
+const isoform = record.isoforms.find(i => i.accession === 'O00254-2')
+
+test('the PAR3 drawing labels the N-terminal features from UniProt', () => {
+  const svg = isoform ? nTerminusFigure(record, isoform) : ''
+  expect(svg).toContain('signal peptide, 1–21')
+  expect(svg).toContain('propeptide, 22–38')
+  expect(svg).toContain('thrombin site, 38–39')
+  expect(svg).toContain('95–120, then 6 more helices')
 })
 
-test('a two-helix protein starts outside, crosses twice and ends outside', () => {
-  const points = chainPoints({
-    length: 60,
-    features: [helix(11, 30), helix(36, 55)],
-  })
-  const membrane = (n: number) => points[n]?.y ?? 0
-  expect(points.slice(1).every(p => p.x > 0 && p.y > 0)).toBe(true)
-  expect(membrane(1)).toBeLessThan(membrane(11))
-  expect(membrane(30)).toBeGreaterThan(membrane(11))
-  expect(membrane(33)).toBeGreaterThan(membrane(30))
-  expect(membrane(55)).toBeLessThan(membrane(36))
-  expect(membrane(60)).toBeLessThan(membrane(55))
-  expect(points[11]?.x).toBe(points[30]?.x)
+test('isoform 2 lacks residues 1–22 and starts at 23', () => {
+  const svg = isoform ? nTerminusFigure(record, isoform) : ''
+  expect(svg).toContain('absent: 1–22')
+  expect(svg).toContain('1–22 not in isoform 2')
+  expect(svg).toContain('propeptide, 23–38')
+  expect(svg).toContain('starts at 23')
+  expect(svg).toContain('drawn on the canonical’s UniProt topology')
 })

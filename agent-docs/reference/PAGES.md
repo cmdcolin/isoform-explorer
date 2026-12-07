@@ -95,8 +95,9 @@ files a page reads.
   `~/src/claudish`). Numbers and the quoted answer sentence come from
   the gene record through `web/lib/stories.ts`, so they follow the data. Each
   post has a hero of a different kind, drawn for it and retaken by
-  `pnpm heroes` from a `figures/` page: a topology drawing generated from
-  UniProt features (`web/lib/topology.ts`), the bases of an exon with its two
+  `pnpm heroes` from a `figures/` page: a topology drawing of the
+  N-terminus up to the first helix, generated from UniProt features
+  (`web/lib/topology.ts`), the bases of an exon with its two
   splice acceptors and the codons between them (`web/lib/acceptor-figure.ts`,
   bases from `pnpm illustration`), a bead chain with the active-site
   palmitate as a skeletal formula (`web/lib/active-site-figure.ts`), an mRNA
