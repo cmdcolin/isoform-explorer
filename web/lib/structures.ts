@@ -173,7 +173,7 @@ export function structureMap(
   const rowsBottom = ROWS_TOP + rows.length * ROW
   const residuesOf = canonical && canonicalResidues(canonical, record.length)
   return canonical && residuesOf && drawn.length > 1
-    ? `<svg class="structure track" viewBox="0 0 ${width} ${rowsBottom + BAND}" style="min-width:${minWidth(width)}px" role="img" aria-label="${esc(`${record.gene}: the exons of a GENCODE transcript for each of ${drawn.length} isoforms, introns shortened, above the canonical's coding exons mapped onto its residues`)}">${numbers(place, canonical)}${guides(place, canonical, ROWS_TOP - 2, rowsBottom)}${rows
+    ? `<svg class="structure track" viewBox="0 0 ${width} ${rowsBottom + BAND}" width="${width}" height="${rowsBottom + BAND}" style="min-width:${minWidth(width)}px" role="img" aria-label="${esc(`${record.gene}: the exons of a GENCODE transcript for each of ${drawn.length} isoforms, introns shortened, above the canonical's coding exons mapped onto its residues`)}">${numbers(place, canonical)}${guides(place, canonical, ROWS_TOP - 2, rowsBottom)}${rows
         .map((row, index) => {
           const top = ROWS_TOP + index * ROW
           const structure = record.structures[row.accession]

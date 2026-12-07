@@ -12,7 +12,7 @@ export function isoformDiagram() {
   const isoform = 124
   const domainWidth = DOMAIN.end - DOMAIN.start
   return `
-    <svg class="isoform-diagram" viewBox="0 0 400 200" role="img" aria-label="Cartoon of a canonical protein with a domain, and an alternative isoform of it with the domain spliced out">
+    <svg class="isoform-diagram" viewBox="0 0 400 200" width="400" height="200" role="img" aria-label="Cartoon of a canonical protein with a domain, and an alternative isoform of it with the domain spliced out">
       <g fill="currentColor" font-size="14">
         <text x="${LEFT}" y="${canonical - 10}">canonical protein</text>
         <text x="${LEFT}" y="${isoform - 10}">alternative isoform</text>

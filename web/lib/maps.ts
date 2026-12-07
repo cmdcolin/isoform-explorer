@@ -471,7 +471,7 @@ export function isoformMap(
   const rowsBottom = rowsTop + isoformRows.length * ROW
   const axisY = rowsBottom + 2
   const height = axisY + 18
-  return `<svg class="map track" viewBox="0 0 ${width} ${height}" style="min-width:${minWidth(width)}px" data-left="${LEFT}" data-step="${Number(s.step.toFixed(5))}" data-top="${rowsTop - 4}" data-bottom="${rowsBottom}" role="img" aria-label="${esc(`${record.gene}: features of the canonical protein above ${isoformRows.length} isoforms drawn on its ${record.length} residues`)}">${featureSvg}${plddtSvg}${exonSvg}${trackSvg}${headers}${isoformSvg}${junctionCuts(s, record.exons, rowsTop - 3, rowsBottom - 3)}${axis(s, record.length, axisY)}</svg>`
+  return `<svg class="map track" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" style="min-width:${minWidth(width)}px" data-left="${LEFT}" data-step="${Number(s.step.toFixed(5))}" data-top="${rowsTop - 4}" data-bottom="${rowsBottom}" role="img" aria-label="${esc(`${record.gene}: features of the canonical protein above ${isoformRows.length} isoforms drawn on its ${record.length} residues`)}">${featureSvg}${plddtSvg}${exonSvg}${trackSvg}${headers}${isoformSvg}${junctionCuts(s, record.exons, rowsTop - 3, rowsBottom - 3)}${axis(s, record.length, axisY)}</svg>`
 }
 
 function axis(
@@ -498,5 +498,5 @@ export function isoformStrip(record: GeneRecord, isoform: Isoform) {
     top: number,
   ) =>
     `<text class="label" x="0" y="${top + 11}">${esc(label)}</text>${isoformBar(s, { accession: '', label, name: '', title: '', tag: '', isoform: value }, top, record.length)}`
-  return `<svg class="strip track" viewBox="0 0 ${width} 86" data-left="${left}" data-step="${Number(s.step.toFixed(5))}" data-top="0" data-bottom="52" role="img" aria-label="${esc(`${isoform.accession} drawn on the ${record.length} residues of the canonical protein`)}">${row('Canonical', { edits: [], segments: [[1, 1, record.length]] }, 6)}${row('Isoform', isoform, 34)}${junctionCuts(s, record.exons, 4, 48)}${axis(s, record.length, 56, [1, record.length])}</svg>`
+  return `<svg class="strip track" viewBox="0 0 ${width} 86" width="${width}" height="86" data-left="${left}" data-step="${Number(s.step.toFixed(5))}" data-top="0" data-bottom="52" role="img" aria-label="${esc(`${isoform.accession} drawn on the ${record.length} residues of the canonical protein`)}">${row('Canonical', { edits: [], segments: [[1, 1, record.length]] }, 6)}${row('Isoform', isoform, 34)}${junctionCuts(s, record.exons, 4, 48)}${axis(s, record.length, 56, [1, record.length])}</svg>`
 }
