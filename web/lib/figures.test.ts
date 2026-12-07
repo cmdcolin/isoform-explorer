@@ -11,7 +11,7 @@ import { CD19_REPORTED, CEBPB_MRNA, CEBPB_NAMES } from './posts-data.ts'
 import { cd19Transcripts } from './cd19.ts'
 import { sashimiFigure } from './sashimi-figure.ts'
 import { skippedExon, smnExon7Figure } from './smn-exon7-figure.ts'
-import { startCodons } from './start-codons-figure.ts'
+import { startCodons, startCodonsFigure } from './start-codons-figure.ts'
 import {
   exonSkipFigure,
   residuesOfExon,
@@ -64,6 +64,14 @@ test('CEBPB start codons derived from UniProt land on the AUGs RefSeq marks', ()
     ['LAP', 521],
     ['LIP', 1046],
   ])
+})
+
+test('the CEBPB drawing marks bZIP on all three proteins and 9aaTAD as absent from LIP', () => {
+  const svg = startCodonsFigure(gene('CEBPB'), CEBPB_MRNA, CEBPB_NAMES)
+  expect(svg.match(/>bZIP</g)).toHaveLength(3)
+  expect(svg.match(/>9aaTAD</g)).toHaveLength(2)
+  expect(svg.match(/>no 9aaTAD</g)).toHaveLength(1)
+  expect(svg).toContain('residues 1–198')
 })
 
 test('the APP sashimi plot joins exon 6 to exon 7 for APP770 and to exon 9 for APP695', () => {

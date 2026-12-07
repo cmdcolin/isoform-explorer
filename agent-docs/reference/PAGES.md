@@ -101,14 +101,16 @@ files a page reads.
   splice acceptors and the codons between them (`web/lib/acceptor-figure.ts`,
   bases from `pnpm illustration`), a bead chain with the active-site
   palmitate as a skeletal formula (`web/lib/active-site-figure.ts`), an mRNA
-  with ribosomes on its start codons and the proteins they make
-  (`web/lib/start-codons-figure.ts`, coordinates from RefSeq in
-  `web/lib/posts-data.ts`), an anatomical drawing of a motor neuron from
-  spinal cord to muscle (`web/lib/motor-neuron-figure.ts`), a chart of
-  GTEx data, and an illustration of a PDB structure in David Goodsell's style
-  (`src/illustration.ts` extracts the atoms, `web/scripts/illustrate.ts` draws
-  them), and CD22's antibody contact residues and each isoform's missing
-  stretch on one residue axis with the Ig-like domains drawn in every bar
+  with ribosomes on its start codons and the proteins they make, all grey,
+  with the stretch each shorter one lacks outlined in orange and bZIP and
+  9aaTAD marked on every bar (`web/lib/start-codons-figure.ts`, coordinates
+  from RefSeq in `web/lib/posts-data.ts`), an anatomical drawing of a motor
+  neuron from spinal cord to muscle (`web/lib/motor-neuron-figure.ts`), a
+  chart of GTEx data, and an illustration of a PDB structure in David
+  Goodsell's style (`src/illustration.ts` extracts the atoms,
+  `web/scripts/illustrate.ts` draws them), and CD22's antibody contact
+  residues and each isoform's missing stretch on one residue axis with the
+  Ig-like domains drawn in every bar
   (`web/lib/contact-grid-figure.ts`, contacts from
   `src/epitopes.ts`), and CD19's canonical transcript above the mRNA that
   skips exon 2, both drawn as exon glyphs from GENCODE coordinates, over the
