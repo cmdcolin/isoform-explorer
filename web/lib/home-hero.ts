@@ -68,7 +68,7 @@ export function heroSchematic(hero: HomeHero) {
     )
     .join('')
   return `<svg class="home-hero-schematic" width="${WIDTH}" height="${HEIGHT}" viewBox="0 0 ${WIDTH} ${HEIGHT}" role="img" aria-label="${hero.gene}: the residues that contact ${hero.partnerGene}, the canonical isoform, and ${isoformName(hero)}, which ends at residue ${keptEnd}">
-${label(25, `Contacts ${hero.partnerGene}`)}
+${label(25, `${hero.gene} residues touching ${hero.partnerGene}`)}
 ${runs(hero.contacts)
   .map(
     ([from, to]) =>

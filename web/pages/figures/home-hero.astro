@@ -17,7 +17,7 @@ const swatch = (colour: string) => `background:${colour}`
         <p class="home-hero-title">
           <b>{hero.accession}-1</b>
           {hero.gene}, canonical: {hero.contacts.length} residues contact {hero.partnerGene}
-          <small>AlphaFold complex, {hero.partnerGene} drawn pulled apart</small>
+          <small>AlphaFold complex; {hero.partnerGene} is drawn pulled apart so the contacts show</small>
         </p>
       </div>
       <div class="home-hero-panel">
@@ -32,7 +32,7 @@ const swatch = (colour: string) => `background:${colour}`
     <p class="home-hero-key">
       <span><i style={swatch(HERO_COLOURS.present)}></i>residues {isoformName(hero)} has (1–{kept})</span>
       <span><i style={swatch(HERO_COLOURS.lost)}></i>residues it lacks ({kept + 1}–{hero.length})</span>
-      <span><i style={swatch(HERO_COLOURS.contact)}></i>contacts {hero.partnerGene}</span>
+      <span><i style={swatch(HERO_COLOURS.contact)}></i>{hero.gene} residues that touch {hero.partnerGene} in the complex ({hero.contacts.length}; {keptContacts(hero)} in {isoformName(hero)})</span>
       <span><i style={swatch(HERO_COLOURS.partner)}></i>{hero.partnerGene}, the partner protein</span>
     </p>
     <script is:inline type="application/json" id="home-hero-data" set:html={JSON.stringify(hero)} />
