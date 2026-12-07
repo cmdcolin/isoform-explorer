@@ -136,7 +136,7 @@ test('the F2RL2 sashimi plot marks both start codons and draws exon 2 in part', 
   expect(svg.match(/class="absent"/g)).toHaveLength(3)
 })
 
-test('exon 2 of CD19 encodes residues 30 to 119, and the hero draws them lost', () => {
+test('exon 2 of CD19 spans residues 30 to 119, and its 89 codons are what the hero draws lost', () => {
   const record = gene('CD19')
   const [from, to] = residuesOfExon(record.exons?.junctions ?? [], 2)
   expect([from, to]).toEqual([30, 119])
@@ -147,8 +147,8 @@ test('exon 2 of CD19 encodes residues 30 to 119, and the hero draws them lost', 
     CD19_REPORTED,
   )
   expect(svg).toContain('exon 2: 267 nt, in frame, left out')
-  expect(svg).toContain('556 residues, 90 lost without exon 2')
-  expect(svg).toContain('466 residues, in frame')
+  expect(svg).toContain('556 residues, 89 lost without exon 2')
+  expect(svg).toContain('467 residues, in frame')
 })
 
 test('no GENCODE 49 transcript of CD19 joins exon 1 to exon 3', () => {

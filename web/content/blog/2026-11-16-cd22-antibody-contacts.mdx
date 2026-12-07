@@ -94,6 +94,9 @@ antibodies.
 
 ## Two crystal structures
 
+Each structure is of a Fab, the antibody's antigen-binding fragment, bound to
+part of CD22.
+
 - **m971, PDB [7O52](https://www.rcsb.org/structure/7O52).** Fab with CD22
   d6–d7, {m971.resolution} Å
   ([Ereño-Orbea et al., 2021](https://doi.org/10.1016/j.jbc.2021.100966)).
@@ -107,9 +110,9 @@ antibodies.
 
 A contact residue is a CD22 residue with a protein atom within 5 Å of the Fab,
 numbered on UniProt's canonical sequence through RCSB's alignment. In 5VL3 each
-copy is paired with the Fab it has the most residues within 5 Å of, so
-crystal-packing contacts are left out, and the post counts the {epratuzumab.contacts.length} residues all
-four copies share ({epratuzumab.any} appear in at least one). Each is then
+copy is paired with the Fab it has the most residues within 5 Å of, so contacts
+between neighbouring complexes in the crystal are left out. The post counts the{' '}
+{epratuzumab.contacts.length} residues all four copies share ({epratuzumab.any} appear in at least one). Each is then
 present or missing in each isoform, from the same UniProt edits the gene page
 draws. An isoform that differs from the canonical only outside a structure's
 stretch cannot be assessed from it, and the table marks it.
@@ -141,8 +144,8 @@ stretch. Isoforms 3 and 4 differ from the canonical only outside{' '}
 
 ## Sugars
 
-The counts include only protein atoms. The 2017 paper reports "a critical role for CD22
-N-linked glycosylation in antibody engagement". In 5VL3, sugars sit on
+The counts include only protein atoms. Ereño-Orbea et al. (2017) report "a
+critical role for CD22 N-linked glycosylation in antibody engagement". In 5VL3, sugars sit on
 asparagines {positionsText(epratuzumab.sugarSites)} of every copy, and the one
 on {positionsText(epratuzumab.sugarContacts)} touches the Fab in all four.{' '}
 {sugarLost.length === 0

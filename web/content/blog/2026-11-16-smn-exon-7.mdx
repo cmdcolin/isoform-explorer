@@ -27,7 +27,8 @@ export const notes = s.isoform.notes.map(n => n.text)
 _SMN1_ encodes the survival motor neuron protein. UniProt links the gene to
 {['no', 'one', 'two', 'three', 'four', 'five'][s.diseases.length] ?? s.diseases.length} forms of spinal muscular atrophy, from{' '}
 <a href={sma1 ? diseaseHref(sma1) : s.href}>spinal muscular atrophy 1</a>,
-which begins before six months of age, to milder forms that begin later. In
+a severe form "with onset before 6 months of age", to milder forms that begin
+later. In
 UniProt's words, they are characterized by "degeneration of the anterior horn
 cells of the spinal cord, leading to symmetrical muscle weakness and atrophy".
 The drawing above shows one of those cells, a motor neuron, and the muscle it
@@ -39,8 +40,8 @@ The human genome has two nearly identical genes side by side, _SMN1_ and _SMN2_ 
 One base differs in exon 7, and with the _SMN2_ base most transcripts lack
 that exon ([Lorson et al., 1999](https://doi.org/10.1073/pnas.96.11.6307)).
 People with spinal muscular atrophy lack a working _SMN1_, so their protein
-comes from _SMN2_, and according to UniProt the severity of the disease depends
-mainly on how many copies of _SMN2_ they have.
+comes from _SMN2_. In UniProt's words, "the severity of the disease is mainly
+determined by the copy number of SMN2".
 
 UniProt has one entry, {s.record.accession}, for the protein of both genes.
 Transcripts without exon 7 encode isoform {s.isoform.name} ({s.isoform.accession}),

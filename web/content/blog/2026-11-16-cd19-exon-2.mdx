@@ -11,8 +11,8 @@ heroAlt:
   'The MANE Select transcript CD19-202 with exon 2 in orange, and under it the
   same exons with exon 2 left out: a dashed ghost where it was, and an arc
   joining exon 1 to exon 3. Below them the CD19 protein bar, 556 residues with
-  30 to 119 orange inside the first Ig-like domain, over a shorter bar of 466
-  residues.'
+  30 to 119 orange, mostly inside the first Ig-like domain, over a shorter bar
+  of 467 residues.'
 ---
 
 import Html from '../../components/Html.astro'
@@ -35,7 +35,8 @@ export const domain = record.features.find(f => f.type === 'Domain')
 export const exonLength = skip.skipped[1] - skip.skipped[0] + 1
 
 [Sotillo et al. (2015)](https://doi.org/10.1158/2159-8290.CD-15-1020) found
-CD19 mRNA "lacking exon 2" in leukaemia that relapsed after CAR T therapy.
+CD19 mRNA "lacking exon 2" in leukaemia that relapsed after chimeric antigen
+receptor (CAR) T cell therapy.
 Exon 2 skipping "allows expression of the N-terminally truncated CD19 variant,
 which fails to trigger killing by CART-19".
 
@@ -46,6 +47,10 @@ In the MANE Select transcript {canonical.id.replace(/\.\d+$/, '')}, exon 2 is{' 
 Ig-like domain ({span(domain.start, domain.end)}).{' '}
 {skip.inFrame ? 'That is a multiple of three, so skipping it keeps' : 'That is not a multiple of three, so skipping it shifts'}{' '}
 the reading frame.
+Both ends of the exon fall inside a codon, so without it the first base of
+codon {residues[0]} joins the last two of codon {residues[1]}: the protein
+loses {exonLength / 3} residues, not {residues[1] - residues[0] + 1}, and is{' '}
+{record.length - exonLength / 3} residues long.
 
 ## Missing from the CD19 page
 

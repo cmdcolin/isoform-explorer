@@ -179,8 +179,10 @@ export function exonSkipFigure(
     transcripts,
     exon,
   )
-  const [lostFrom, lostTo] = residuesOfExon(record.exons?.junctions ?? [], exon)
-  const lost = lostTo - lostFrom + 1
+  const junctions = record.exons?.junctions ?? []
+  const [lostFrom, lostTo] = residuesOfExon(junctions, exon)
+  const exonBases = (junctions[exon - 1] ?? 0) - (junctions[exon - 2] ?? 0)
+  const lost = skip?.inFrame ? exonBases / 3 : lostTo - lostFrom + 1
   const domain = record.features.find(
     f => f.type === 'Domain' && f.start <= lostTo && f.end >= lostFrom,
   )
