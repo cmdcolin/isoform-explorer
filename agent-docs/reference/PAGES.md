@@ -84,6 +84,10 @@ files a page reads.
     the edit that causes them, then transcripts, UniProt's note and links
     (UniProt, Ensembl, RefSeq, AlphaFold DB, isoform superposed on canonical in
     JBrowse, transcripts on the genome).
+  - Links to the other resources that list the gene (ExonSkipDB, ASpdb,
+    APPRIS, from `elsewhere.json`), each with a few words on what it adds and
+    a link to Comparison. The owner wanted them as a sign of working beside
+    those resources rather than apart from them.
   - A link to Interface explorer for proteins with a disease annotation
     (`https://cmdcolin.github.io/interface-explorer/genes/?q=<gene>`), which is
     where ClinVar variants live. This site does not show variants.

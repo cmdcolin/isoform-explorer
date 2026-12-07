@@ -308,3 +308,12 @@ export const SEARCH = {
   ensembl: 'search/ensembl.json',
   refseq: 'search/refseq.json',
 } as const
+
+/** Other resources with a page for this protein's gene: the symbol or ENSG id to link with. */
+export interface Elsewhere {
+  exonSkipDB?: string
+  aspdb?: string
+  appris?: string
+}
+
+export const ELSEWHERE = 'elsewhere.json'

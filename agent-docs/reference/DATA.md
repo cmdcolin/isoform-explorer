@@ -67,6 +67,17 @@ how to run each step.
   to the page. Each
   value is a list, since a symbol or transcript can name more than one target
   (`SEARCH` and `Lookup` in `src/types.ts`).
+- `site/data/elsewhere.json`: per accession, the other resources that list
+  the protein's gene, and the id each one is linked by (`Elsewhere` in
+  `src/types.ts`): ExonSkipDB by symbol, from its TCGA and GTEx tables; ASpdb
+  by UniProt accession, from `AS_event_info.txt`, linked with ASpdb's symbol;
+  APPRIS by unversioned ENSG, from `appris_data.principal.txt`. Written by
+  `pnpm elsewhere` from `index.json` and the gene records, so run it after
+  `pnpm isoforms`. A gene a resource does not list gets no link, because
+  ExonSkipDB and ASpdb answer an unknown gene with an empty page, not a 404
+  (ASpdb's is 12 MB). DIGGER and DoChaP are not linked: neither publishes a
+  gene list short of a 105 MB archive or a 1 GB database, and DIGGER lacks
+  genes as common as CD19 (checked 2026-12-07).
 - `out/interfaces.json`: per accession, partner → confident interface residues.
   Written by `src/interfaces.ts`, read by `src/isoforms.ts`, absent partners
   simply give no interface rows.

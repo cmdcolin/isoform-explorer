@@ -4,7 +4,7 @@ import { isoformAtLocusUrl, isoformUrl, transcriptsUrl } from '../../../src/link
 import type { Isoform } from '../../../src/types.ts'
 import TranscriptList from '../../components/TranscriptList.astro'
 import Layout from '../../layouts/Layout.astro'
-import { gene, indexRows } from '../../lib/data.ts'
+import { elsewhere, gene, indexRows } from '../../lib/data.ts'
 import { diseaseHref, diseasesOfPage } from '../../lib/diseases.ts'
 import { GROUPS, GROUP_LABELS } from '../../lib/features.ts'
 import { codingNote } from '../../lib/labels.ts'
@@ -31,7 +31,7 @@ import {
   transcriptOf,
 } from '../../lib/loss.ts'
 import { blocks, isoformMap, isoformStrip, spanData } from '../../lib/maps.ts'
-import { INTERFACE_EXPLORER, JBROWSE } from '../../lib/site.ts'
+import { INTERFACE_EXPLORER, JBROWSE, elsewhereLinks, href } from '../../lib/site.ts'
 import { structureMap } from '../../lib/structures.ts'
 
 export function getStaticPaths() {
@@ -60,6 +60,7 @@ const proteinViewUrl = (transcript: string, structures: { url: string }[]) =>
     : isoformUrl(record.gene, transcript, structures, JBROWSE)
 const explorerGene = record.explorer.gene
 const explorerIsoforms = record.explorer.isoforms
+const otherResources = elsewhereLinks(elsewhere()[record.accession] ?? {})
 const uniprot = `https://www.uniprot.org/uniprotkb/${record.accession}/entry`
 const others = record.isoforms.length
 const linkedDiseases = diseasesOfPage(record.page)
@@ -189,6 +190,15 @@ const description = `${others === 1 ? 'The one alternative isoform' : `Each of t
             </a>
           )}
           ; this site shows no variants.
+        </p>
+      )
+    }
+    {
+      otherResources.length > 0 && (
+        <p class="muted">
+          {record.gene} elsewhere:{' '}
+          {otherResources.map(({ name, what, url }, k) => <>{k > 0 && ', '}<a href={url}>{name}</a> ({what})</>)}. <a
+            href={href('comparison/')}>How they compare</a>.
         </p>
       )
     }

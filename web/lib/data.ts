@@ -1,7 +1,14 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 
-import type { Disease, GeneRecord, IndexRow, Totals } from '../../src/types.ts'
+import { ELSEWHERE } from '../../src/types.ts'
+import type {
+  Disease,
+  Elsewhere,
+  GeneRecord,
+  IndexRow,
+  Totals,
+} from '../../src/types.ts'
 
 const DATA = join(process.cwd(), 'site', 'data')
 
@@ -20,4 +27,5 @@ function once<T>(path: string) {
 export const indexRows = once<IndexRow[]>('index.json')
 export const totals = once<Totals>('totals.json')
 export const diseases = once<Disease[]>('diseases.json')
+export const elsewhere = once<Record<string, Elsewhere>>(ELSEWHERE)
 export const gene = (page: string) => read<GeneRecord>(`genes/${page}.json`)
