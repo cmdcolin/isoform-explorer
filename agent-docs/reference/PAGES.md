@@ -2,8 +2,8 @@
 name: pages
 description:
   "What each page of Isoform explorer shows and why it is laid out that way:
-  home, browse, the gene page, the blog and the disease pages. Read before
-  adding or changing a page."
+  home, browse, the gene page, the blog, the disease pages and the comparison.
+  Read before adding or changing a page."
 ---
 
 # Pages
@@ -149,4 +149,15 @@ files a page reads.
   visitor can type "cystic fibrosis". Gene pages link their
   diseases, and posts may name a disease to explain a gene to a lay reader,
   attributed to UniProt.
+- **Comparison (`/comparison/`):** modelled on Interface explorer's page of
+  the same name: a table of related isoform and splicing resources (input,
+  what each shows of the protein, structure, genome view), each linked to its
+  paper by DOI, then "What it adds" and "Where others go further". Every DOI
+  was confirmed through Crossref and every cell checked against the paper or
+  site (2026-12-07). "What it adds" claims no first: ExonSkipDB already lists
+  the canonical's UniProt features an exon skip removes, so the difference is
+  every UniProt isoform, whatever the splicing, and the interface residues. ASpedia was left out because its site no longer resolves;
+  Exon Ontology has no site link because its pages did not load. Counts for
+  this site come from `totals.json`; counts for others are the paper's own,
+  typed in, so check them again when a row changes.
 - **About:** scope, sources, each rule above, and what is left out.

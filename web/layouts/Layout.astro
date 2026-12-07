@@ -8,7 +8,7 @@ import { INTERFACE_EXPLORER, REPOSITORY, href } from '../lib/site.ts'
 interface Props {
   title?: string
   description?: string
-  nav?: 'browse' | 'diseases' | 'search' | 'blog' | 'architecture' | 'about'
+  nav?: 'browse' | 'diseases' | 'search' | 'blog' | 'architecture' | 'comparison' | 'about'
   indexed?: boolean
   image?: ImageMetadata
 }
@@ -28,6 +28,7 @@ const exploreActive = explore.some(([key]) => key === nav)
 const links = [
   ['blog', 'Blog', 'blog/'],
   ['architecture', 'How it works', 'architecture/'],
+  ['comparison', 'Comparison', 'comparison/'],
   ['about', 'About', 'about/'],
 ] as const
 ---

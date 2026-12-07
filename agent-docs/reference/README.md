@@ -28,6 +28,6 @@ re-try it, with the reason, rather than a shelf of its own
 | [deploy](DEPLOY.md) | How the site is published, how its JBrowse links load, and the two branches not on main that the owner has to decide about. Read before pushing, before changing a JBrowse link, or before deleting a branch. |
 | [epitopes](EPITOPES.md) | Antibody contact residues projected onto isoforms: the wording the owner agreed, how src/epitopes.ts computes them, the CD22 result written up as a blog post, and what a rollout to more structures would need. Read before touching src/epitopes.ts, web/lib/epitope.ts or any epitope copy. |
 | [ig-collaboration](IG_COLLABORATION.md) | The collaborator on Ig-domain immunotherapy targets (CD33, CD22): what they argued, the changes that came out of it, and the ideas ruled out. Read before proposing work framed around that collaboration. |
-| [pages](PAGES.md) | What each page of Isoform explorer shows and why it is laid out that way: home, browse, the gene page, the blog and the disease pages. Read before adding or changing a page. |
+| [pages](PAGES.md) | What each page of Isoform explorer shows and why it is laid out that way: home, browse, the gene page, the blog, the disease pages and the comparison. Read before adding or changing a page. |
 
 <!-- END GENERATED INDEX -->

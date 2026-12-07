@@ -1,0 +1,252 @@
+---
+import { CONFIDENT } from '../../src/interfaces.ts'
+import { FOLDED_PLDDT } from '../../src/isoforms.ts'
+import Layout from '../layouts/Layout.astro'
+import { totals } from '../lib/data.ts'
+import { INTERFACE_EXPLORER, JBROWSE, href } from '../lib/site.ts'
+
+const t = totals()
+const n = (value: number) => value.toLocaleString()
+
+interface Link {
+  label: string
+  url: string
+}
+
+interface Resource {
+  name: string
+  year: string
+  paper: Link
+  paper2?: Link
+  site?: Link
+  input: string
+  protein: string
+  structure: string
+  genome: string
+  ours?: boolean
+}
+
+const resources: Resource[] = [
+  {
+    name: 'Isoform explorer',
+    year: '2026',
+    paper: { label: 'Method', url: href('architecture/') },
+    site: { label: 'this site', url: href() },
+    input: 'A gene symbol, UniProt accession, Ensembl transcript or RefSeq NM',
+    protein: `The canonical residues each of ${n(t.isoforms)} UniProt isoforms lacks or replaces, and the UniProt domains, sites, modifications, signal peptides and transmembrane segments they overlap`,
+    structure: `Canonical residues at pLDDT ≥ ${FOLDED_PLDDT} the isoform lacks, its own AlphaFold DB model where there is one, and predicted partner-interface residues it lacks (AlphaFold DB complexes, ipSAE ≥ ${CONFIDENT})`,
+    genome: 'GENCODE and RefSeq transcripts in JBrowse 2, with the isoform superposed on the canonical',
+    ours: true,
+  },
+  {
+    name: 'DoChaP',
+    year: '2021',
+    paper: { label: 'NAR', url: 'https://doi.org/10.1093/nar/gkab357' },
+    site: { label: 'dochap.bgu.ac.il', url: 'https://dochap.bgu.ac.il/' },
+    input: 'A gene symbol, in one of five species or as an ortholog pair',
+    protein: 'Pfam, SMART, CDD and TIGRFAMs domains on the proteins of RefSeq and Ensembl protein-coding transcripts (RefSeq only for rat and frog)',
+    structure: '—',
+    genome: 'Transcripts in genomic context',
+  },
+  {
+    name: 'DIGGER',
+    year: '2021, 2025',
+    paper: { label: 'NAR 2021', url: 'https://doi.org/10.1093/nar/gkaa768' },
+    paper2: { label: 'NAR 2025', url: 'https://doi.org/10.1093/nar/gkaf384' },
+    site: { label: 'DIGGER 2.0', url: 'https://exbio.wzw.tum.de/digger/' },
+    input: 'Exons, isoforms or transcripts, singly or as a list',
+    protein: 'Protein–protein and domain–domain interactions mapped to exons, so an exon skip shows which interactions it may affect',
+    structure: 'Pfam domain–domain interactions, and for some interactions interface residues from experimental structures',
+    genome: '—',
+  },
+  {
+    name: 'APPRIS',
+    year: '2022',
+    paper: { label: 'NAR', url: 'https://doi.org/10.1093/nar/gkab1058' },
+    site: { label: 'appris.bioinfo.cnio.es', url: 'https://appris.bioinfo.cnio.es/' },
+    input: 'A gene or transcript, in ten species',
+    protein: 'A principal isoform per gene, chosen from structure, function and conservation, and a functional score for every splice isoform',
+    structure: 'AlphaFold DB models among its evidence',
+    genome: '—',
+  },
+  {
+    name: 'ExonSkipDB',
+    year: '2020',
+    paper: { label: 'NAR', url: 'https://doi.org/10.1093/nar/gkz917' },
+    site: { label: 'ccsm.uth.edu/ExonSkipDB', url: 'https://ccsm.uth.edu/ExonSkipDB' },
+    input: 'A gene symbol or Entrez ID, for exon skipping events seen in TCGA and GTEx',
+    protein: 'The UniProt features of the canonical protein each in-frame exon skip removes, in about 14,000 genes',
+    structure: '—',
+    genome: '—',
+  },
+  {
+    name: 'ASpdb',
+    year: '2025',
+    paper: { label: 'NAR', url: 'https://doi.org/10.1093/nar/gkae1018' },
+    site: { label: 'biodataai.uth.edu/ASpdb', url: 'https://biodataai.uth.edu/ASpdb/' },
+    input: 'A gene symbol',
+    protein: 'Splicing events, sequence variation and functional annotation per isoform',
+    structure: 'AlphaFold 2 models of more than 7,200 alternative isoforms compared with their canonicals, beside experimental structures of over 3,400 canonicals',
+    genome: '—',
+  },
+  {
+    name: 'isoform.io',
+    year: '2022',
+    paper: { label: 'eLife', url: 'https://doi.org/10.7554/eLife.82556' },
+    site: { label: 'isoform.io', url: 'https://www.isoform.io/' },
+    input: 'A transcript from CHESS, the human catalogue assembled from GTEx RNA-seq',
+    protein: '—',
+    structure: '130,700 distinct proteins from 237,295 CHESS transcripts, predicted with ColabFold (AlphaFold DB for 3,302 over 1,000 residues), with pLDDT',
+    genome: '—',
+  },
+  {
+    name: 'IsoformSwitchAnalyzeR',
+    year: '2019',
+    paper: { label: 'Bioinformatics', url: 'https://doi.org/10.1093/bioinformatics/btz247' },
+    site: { label: 'Bioconductor', url: 'https://bioconductor.org/packages/IsoformSwitchAnalyzeR' },
+    input: 'Your own RNA-seq isoform quantification',
+    protein: 'Consequences of isoform switches between conditions, such as protein domains gained or lost',
+    structure: '—',
+    genome: '—',
+  },
+  {
+    name: 'tappAS',
+    year: '2020',
+    paper: { label: 'Genome Biol', url: 'https://doi.org/10.1186/s13059-020-02028-w' },
+    site: { label: 'app.tappas.org', url: 'https://app.tappas.org/' },
+    input: 'Your own isoform-level quantification, often from long reads',
+    protein: 'Domains, motifs and sites per isoform, tested for change between conditions',
+    structure: '—',
+    genome: '—',
+  },
+  {
+    name: 'IsoVis',
+    year: '2024',
+    paper: { label: 'NAR', url: 'https://doi.org/10.1093/nar/gkae343' },
+    site: { label: 'isomix.org/isovis', url: 'https://isomix.org/isovis/' },
+    input: 'Your own transcriptome (GTF, GFF or BED), with linked Ensembl isoforms for any chordate, fly or yeast',
+    protein: 'Domains, signal peptides and disordered regions from InterPro on the exons of the Ensembl canonical transcript, above your isoforms and their expression',
+    structure: '—',
+    genome: 'Exon structures, not a genome browser',
+  },
+  {
+    name: 'Exon Ontology',
+    year: '2017',
+    paper: { label: 'Genome Res', url: 'https://doi.org/10.1101/gr.212696.116' },
+    input: 'Genomic coordinates of a list of exons',
+    protein: 'Protein features encoded by those exons (domains, modifications, signal peptides and more), tested for enrichment',
+    structure: '—',
+    genome: '—',
+  },
+  {
+    name: 'AlphaFold DB',
+    year: '2025',
+    paper: { label: 'NAR', url: 'https://doi.org/10.1093/nar/gkaf1226' },
+    site: { label: 'alphafold.ebi.ac.uk', url: 'https://alphafold.ebi.ac.uk/' },
+    input: 'A UniProt accession',
+    protein: '—',
+    structure: 'Models of 40,054 UniProt isoforms since version 6 (October 2025); our source for isoform models',
+    genome: '—',
+  },
+]
+
+const COLUMNS = ['Input', 'Protein', 'Structure', 'Genome'] as const
+const cells = (r: Resource) => [r.input, r.protein, r.structure, r.genome]
+---
+
+<Layout
+  title="Comparison"
+  nav="comparison"
+  description="How Isoform explorer compares with other resources for protein isoforms and alternative splicing, and what it adds."
+>
+  <h1>How it compares</h1>
+  <p class="lede">
+    Many tools put protein domains on transcripts, and AlphaFold DB now models UniProt's isoforms. Isoform explorer puts
+    each UniProt isoform on its canonical protein's sequence and compares the two by residue and UniProt feature for every
+    reviewed human entry that describes an isoform, and by model confidence and predicted partner interface where
+    AlphaFold DB has the models.
+  </p>
+
+  <div class="table-wrap">
+    <table class="comparison">
+      <thead>
+        <tr>
+          <th>Resource</th>
+          {COLUMNS.map(c => <th>{c}</th>)}
+        </tr>
+      </thead>
+      <tbody>
+        {
+          resources.map(r => (
+            <tr class={r.ours ? 'ours' : undefined}>
+              <td>
+                <strong>{r.name}</strong> <span class="muted">{r.year}</span>
+                <div class="comparison-links">
+                  <a href={r.paper.url}>{r.paper.label}</a>
+                  {r.paper2 && <a href={r.paper2.url}>{r.paper2.label}</a>}
+                  {r.site && <a href={r.site.url}>{r.site.label}</a>}
+                </div>
+              </td>
+              {cells(r).map(c => (
+                <td class={c === '—' ? 'muted' : undefined}>{c}</td>
+              ))}
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+
+  <div class="prose">
+    <h2>What it adds</h2>
+    <ul>
+      <li>
+        <strong>Every UniProt isoform against its canonical.</strong> ExonSkipDB lists the UniProt features an exon skip
+        removes, and tappAS and Exon Ontology annotate sites, modifications, signal peptides and transmembrane segments
+        in your own data. Here every isoform UniProt describes, whatever the splicing behind it, is placed on its canonical
+        protein, and the canonical's UniProt features it lacks are listed.
+      </li>
+      <li>
+        <strong>Model confidence and interfaces, residue by residue.</strong> isoform.io, ASpdb and AlphaFold DB model
+        isoforms; here the confidently modelled residues and the predicted partner-interface residues of the canonical
+        protein are counted against what each isoform has. DIGGER maps interactions to exons through domain–domain
+        interactions and, for some, interface residues from experimental structures; the interfaces here come from
+        AlphaFold DB's predicted complexes, for {n(t.interfaceProteins)} proteins.
+      </li>
+      <li>
+        <strong>No data to bring.</strong> Look up a GENCODE or RefSeq transcript from RNA-seq or a variant report and,
+        if UniProt maps it to an isoform, land on that isoform. IsoformSwitchAnalyzeR, tappAS and IsoVis start from your
+        own data, and Exon Ontology from your own list of exons.
+      </li>
+    </ul>
+
+    <h2>Where others go further</h2>
+    <ul>
+      <li>
+        DoChaP covers the RefSeq and Ensembl protein-coding transcripts of five species, ExonSkipDB the exon skips seen
+        in TCGA and GTEx, and isoform.io models the 130,700 proteins of 237,295 human transcripts; Isoform explorer covers
+        only the {n(t.isoforms)} isoforms UniProt describes. Other transcripts are in the GENCODE and RefSeq tracks in
+        <a href={JBROWSE}>JBrowse 2</a>.
+      </li>
+      <li>
+        <a href="https://doi.org/10.1016/j.cell.2016.01.029">Yang et al. (2016)</a> measured interactions of isoforms in
+        the lab and found most isoform pairs share less than half of them. No isoform here was modelled with a partner;
+        a kept interface means only that its residues are present.
+      </li>
+      <li>
+        DIGGER covers human and mouse interactions from BioGRID and other databases that domain or structural evidence
+        supports, and with NEASE tests spliced exons for pathway enrichment.
+      </li>
+      <li>
+        APPRIS chooses a principal isoform from structure, function and conservation; Isoform explorer takes UniProt's
+        canonical as given.
+      </li>
+      <li>
+        IsoformSwitchAnalyzeR and tappAS test changes in isoform use between conditions, and IsoVis shows expression
+        beside each isoform. Isoform explorer compares sequences and says nothing about where or how much an isoform is
+        made.
+      </li>
+      <li>ClinVar variants on predicted interfaces are in <a href={INTERFACE_EXPLORER}>Interface explorer</a>.</li>
+    </ul>
+  </div>
+</Layout>

@@ -1113,3 +1113,27 @@ a.chip {
   border-radius: 6px;
   vertical-align: -1px;
 }
+
+.comparison {
+  margin: 20px 0 8px;
+}
+
+.comparison td {
+  min-width: 160px;
+}
+
+.comparison tr.ours td {
+  background: var(--surface-2);
+}
+
+.comparison tr.ours td:first-child {
+  box-shadow: inset 3px 0 var(--interface);
+}
+
+.comparison-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  margin-top: 2px;
+  font-size: 13px;
+}
