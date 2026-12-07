@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro'
+import { gene } from '../../lib/data.ts'
+import { smnExon7Figure } from '../../lib/smn-exon7-figure.ts'
+
+const figure = smnExon7Figure(gene('SMN1'), 'Q16637-3')
+---
+
+<Layout title="SMN1 and SMN2 exon 7" indexed={false}>
+  <div class="hero-figure"><Fragment set:html={figure} /></div>
+</Layout>

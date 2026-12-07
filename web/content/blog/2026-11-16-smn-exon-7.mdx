@@ -16,7 +16,9 @@ heroAlt:
   branches and ends on five striped, pink muscle fibres.'
 ---
 
+import Html from '../../components/Html.astro'
 import { diseaseHref } from '../../lib/diseases.ts'
+import { smnExon7Figure } from '../../lib/smn-exon7-figure.ts'
 import { story } from '../../lib/stories.ts'
 
 export const s = story('SMN1', 'Q16637-3')
@@ -42,6 +44,8 @@ that exon ([Lorson et al., 1999](https://doi.org/10.1073/pnas.96.11.6307)).
 People with spinal muscular atrophy lack a working _SMN1_, so their protein
 comes from _SMN2_. In UniProt's words, "the severity of the disease is mainly
 determined by the copy number of SMN2".
+
+<Html html={smnExon7Figure(s.record, s.isoform.accession)} />
 
 UniProt has one entry, {s.record.accession}, for the protein of both genes.
 Transcripts without exon 7 encode isoform {s.isoform.name} ({s.isoform.accession}),

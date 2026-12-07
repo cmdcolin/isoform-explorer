@@ -10,6 +10,7 @@ import { expressionOf } from './expression.ts'
 import { CD19_REPORTED, CEBPB_MRNA, CEBPB_NAMES } from './posts-data.ts'
 import { cd19Transcripts } from './cd19.ts'
 import { sashimiFigure } from './sashimi-figure.ts'
+import { skippedExon, smnExon7Figure } from './smn-exon7-figure.ts'
 import { startCodons } from './start-codons-figure.ts'
 import {
   exonSkipFigure,
@@ -159,4 +160,14 @@ test('no GENCODE 49 transcript of CD19 joins exon 1 to exon 3', () => {
   )
   expect(svg).toContain('None of the 5 joins exon 1 to exon 3')
   expect(svg).toContain("UniProt P15391's 2 isoforms")
+})
+
+test('SMN-delta7 skips the 54-base exon 7, and its last residues are read from exon 8', () => {
+  const { skipped } = skippedExon(gene('SMN1'), 'Q16637-3')
+  expect(skipped[1] - skipped[0] + 1).toBe(54)
+  const svg = smnExon7Figure(gene('SMN1'), 'Q16637-3')
+  expect(svg).toContain('at base 6 of exon 7, in codon 280')
+  expect(svg.match(/class="residue"/g)).toHaveLength(16 + 4)
+  expect(svg).toContain('residues 279–294, GFRQNQKEGRCSHSLN')
+  expect(svg).toContain('SMN-delta7 ends in EMLA, read from exon 8')
 })
