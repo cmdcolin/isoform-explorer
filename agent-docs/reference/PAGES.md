@@ -106,8 +106,9 @@ files a page reads.
   spinal cord to muscle (`web/lib/motor-neuron-figure.ts`), a chart of
   GTEx data, and an illustration of a PDB structure in David Goodsell's style
   (`src/illustration.ts` extracts the atoms, `web/scripts/illustrate.ts` draws
-  them), and a grid of antibody contact residues per isoform under CD22's
-  domain map (`web/lib/contact-grid-figure.ts`, contacts from
+  them), and CD22's antibody contact residues and each isoform's missing
+  stretch on one residue axis with the Ig-like domains drawn in every bar
+  (`web/lib/contact-grid-figure.ts`, contacts from
   `src/epitopes.ts`), and CD19's canonical transcript above the mRNA that
   skips exon 2, both drawn as exon glyphs from GENCODE coordinates, over the
   protein bar the skip shortens (`exonSkipFigure` in
