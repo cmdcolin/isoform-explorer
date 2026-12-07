@@ -32,7 +32,6 @@ references to it, so grep before moving one.
 
 | Doc | What it proposes |
 | --- | --- |
-| [blog-figures-share-one-palette-and-form](ready/blog-figures-share-one-palette-and-form.md) | Blue and orange mean something different in each blog figure, and tissue shares are shown as prose, bullets or a table depending on the post; a design pass would give the figures the site's palette and one chart for tissue shares, and rework the heroes that do not carry their post's point. |
 | [interface-explorer-does-not-link-back](ready/interface-explorer-does-not-link-back.md) | A gene page links out to Interface explorer for proteins with a disease annotation, and Interface explorer links nowhere in return, so a visitor who starts there never learns this site exists. The edit lands in the sibling repository, not this one. |
 | [lef1-post-on-a-lost-partner-interface](ready/lef1-post-on-a-lost-partner-interface.md) | Three LEF1 isoforms each lack all 28 residues of the predicted β-catenin interface, a case no post has used yet, since no post is about a partner interface at all; the hero would be a Wnt pathway cartoon, a kind the blog does not have. |
 | [ndufv3-post-on-a-mane-isoform-four-times-the-canonical](ready/ndufv3-post-on-a-mane-isoform-four-times-the-canonical.md) | NDUFV3's MANE Select transcript encodes 473 residues against UniProt's 108-residue canonical, so the page measures losses against the shorter form; a post could use it to explain what "canonical" means, with a scale ruler as its hero. |
