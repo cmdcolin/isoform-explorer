@@ -19,6 +19,7 @@ heroAlt:
 
 import Html from '../../components/Html.astro'
 import { gene } from '../../lib/data.ts'
+import { tissueShareChart } from '../../lib/expression-figure.ts'
 import {
   expressionOf,
   share,
@@ -91,18 +92,21 @@ RNA only, and there is plenty of it. In our tally of GTEx v8 junction reads (see
 [the expression post](../2026-11-16-where-isoforms-are-made/) for the method),
 the isoform's junction, which skips exon 6 and enters exon 7 late, is in{' '}
 {e.isoformSamples.toLocaleString()} of {e.samples.toLocaleString()} samples and
-has {share(e)} of the reads at its splice site overall. The share varies by
-tissue:
+has {share(e)} of the reads at its splice site overall. The share is highest in
+skeletal muscle, at {tissueShare(e, 'Muscle - Skeletal')}, then heart left
+ventricle, at {tissueShare(e, 'Heart - Left Ventricle')}, and between 6% and 30%
+in every other tissue with at least 200 reads at the site. GTEx's transcript TPM
+for {s.isoform.transcripts.ensembl[0]} gives a similar pattern:{' '}
+{tissueTpmShare(e, 'Muscle - Skeletal')} of the gene in skeletal muscle and{' '}
+{tissueTpmShare(e, 'Heart - Left Ventricle')} in heart left ventricle.
 
-- {tissueShare(e, 'Muscle - Skeletal')} in skeletal muscle
-- {tissueShare(e, 'Heart - Left Ventricle')} in heart left ventricle
-- {tissueShare(e, 'Brain - Frontal Cortex (BA9)')} in frontal cortex
-- {tissueShare(e, 'Cells - Cultured fibroblasts')} in cultured fibroblasts and{' '}
-  {tissueShare(e, 'Esophagus - Mucosa')} in esophageal mucosa
-
-GTEx's transcript TPM for {s.isoform.transcripts.ensembl[0]} gives a similar
-pattern: {tissueTpmShare(e, 'Muscle - Skeletal')} of the gene in skeletal muscle
-and {tissueTpmShare(e, 'Cells - Cultured fibroblasts')} in cultured fibroblasts.
+<Html
+  html={tissueShareChart(
+    e,
+    'ZDHHC16 isoform 3 (Q969W1-3) in GTEx v8',
+    'reads leaving exon 5 that skip exon 6, against TPM',
+  )}
+/>
 Mice lacking ZDHHC16 develop cardiomyopathy
 ([Zhou et al., 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4697436/)), a
 finding about the gene. We found no study of what the isoform without the

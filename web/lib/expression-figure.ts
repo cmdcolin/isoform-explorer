@@ -1,5 +1,9 @@
-import { expressionOf, tissuesNamed } from './expression.ts'
-import { shareChart } from './share-chart.ts'
+import {
+  type ExpressionCase,
+  expressionOf,
+  tissuesNamed,
+} from './expression.ts'
+import { junctionShare, shareChart } from './share-chart.ts'
 
 export const FIGURE_TISSUES = new Map([
   ['Brain - Cerebellar Hemisphere', 'Cerebellar hemisphere'],
@@ -33,6 +37,22 @@ export function expressionFigure() {
       title: 'NDUFC2 isoform 4 (O95298-2), no membrane helix',
       subtitle: `its junction is in ${ndufc2.isoformSamples} of ${ndufc2.samples.toLocaleString()} GTEx samples`,
       tissues: labelled(tissuesNamed(ndufc2, [...FIGURE_TISSUES.keys()])),
+    },
+  ])
+}
+
+export function tissueShareChart(
+  c: ExpressionCase,
+  title: string,
+  subtitle: string,
+) {
+  return shareChart([
+    {
+      title,
+      subtitle,
+      tissues: labelled(tissuesNamed(c, [...FIGURE_TISSUES.keys()])).toSorted(
+        (a, b) => (junctionShare(b) ?? -1) - (junctionShare(a) ?? -1),
+      ),
     },
   ])
 }

@@ -19,11 +19,10 @@ heroAlt:
 
 import Html from '../../components/Html.astro'
 import { gene } from '../../lib/data.ts'
-import { FIGURE_TISSUES } from '../../lib/expression-figure.ts'
+import { tissueShareChart } from '../../lib/expression-figure.ts'
 import {
   expressionOf,
   largestTpmShare,
-  shareTable,
   tissueShare,
 } from '../../lib/expression.ts'
 import { sashimiFigure } from '../../lib/sashimi-figure.ts'
@@ -121,6 +120,16 @@ in the opposite direction, rare by its junction and a third of the gene by TPM;
 [Exploring tissue-specific splicing](../2026-11-16-where-isoforms-are-made/) explains the
 junction count.
 
-<Html html={shareTable(e, FIGURE_TISSUES)} />
+In the chart, each circle is M1's share of the junction reads into exon 11 in
+one tissue, the bar behind it the middle half of that tissue's samples, and the
+diamond M1's share of the gene's transcript TPM.
+
+<Html
+  html={tissueShareChart(
+    e,
+    'PKM M1 (P14618-2) in GTEx v8',
+    'reads into exon 11 from M1’s exon, against TPM',
+  )}
+/>
 
 <a href={s.href}>Open M1 on the PKM page</a>.
