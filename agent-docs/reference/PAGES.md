@@ -110,14 +110,14 @@ files a page reads.
   Goodsell's style (`src/illustration.ts` extracts the atoms,
   `web/scripts/illustrate.ts` draws them), and CD22's antibody contact
   residues and each isoform's missing stretch on one residue axis with the
-  Ig-like domains drawn in every bar
-  (`web/lib/contact-grid-figure.ts`, contacts from
-  `src/epitopes.ts`), and CD19's canonical transcript above the mRNA that
-  skips exon 2, both drawn as exon glyphs from GENCODE coordinates, over the
-  protein bar the skip shortens (`exonSkipFigure` in
-  `web/lib/exon-figures.ts`, transcripts from
-  `src/gene-transcripts.ts`). A hero carries the post's point on its own: the
-  same module's `transcriptSetsFigure` nests GENCODE's transcripts and
+  Ig-like domains drawn in every bar (`web/lib/contact-grid-figure.ts`,
+  contacts from `src/epitopes.ts`), and CD19's canonical mRNA above the one
+  that skips exon 2, both drawn spliced, exon lengths from GENCODE
+  coordinates, each over its protein aligned codon by codon (`exonSkipFigure`
+  in `web/lib/exon-figures.ts`, transcripts from `src/gene-transcripts.ts`;
+  spliced rather than genomic, so introns do not shrink exon 2 to a sliver and
+  the drawing fits the 7:4 card). A hero carries the post's point on its own:
+  the same module's `transcriptSetsFigure` nests GENCODE's transcripts and
   UniProt's isoforms, which is context rather than the point, so it is inline
   SVG inside the post instead. Screenshots of the gene page and
   of JBrowse appear inside posts as figures, never as heroes. A new post needs a

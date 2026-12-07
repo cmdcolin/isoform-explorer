@@ -13,11 +13,15 @@ const STYLE = `
 .exon-figure text { font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
 .exon-figure .title { font-size: 30px; font-weight: 650; fill: var(--text); }
 .exon-figure .subtitle { font-size: 18px; fill: var(--text-2); }
+.exon-figure .lede { font-size: 16px; fill: var(--text-2); }
 .exon-figure .subset { font-size: 18px; font-weight: 650; }
 .exon-figure .name { font-size: 18px; font-weight: 600; fill: var(--text); }
 .exon-figure .small { font-size: 15px; fill: var(--text-2); }
 .exon-figure .bar-label { font-size: 13px; font-weight: 600; text-anchor: middle; fill: var(--surface); }
-.exon-figure .mid { text-anchor: middle; fill: var(--caution); font-weight: 600; }
+.exon-figure .mid { font-size: 14px; text-anchor: middle; fill: var(--caution); font-weight: 600; }
+.exon-figure .length { font-size: 15px; font-weight: 600; text-anchor: end; fill: var(--text); }
+.exon-figure .exon-number { font-size: 14px; text-anchor: middle; fill: var(--text-2); }
+.exon-figure .lacks { fill: var(--caution); font-weight: 600; }
 .exon-figure .note { font-size: 17px; font-weight: 600; fill: var(--caution); }
 `
 
@@ -160,77 +164,133 @@ function geometry(
     ].join(' · ')
     return `${label(t.name, detail, y)}${glyph(t.exons, t.cds, y, false)}`
   }
-  return { coding, others, canonical, skip, highlight, x, glyph, label, row }
+  return { coding, others, canonical, skip, row }
 }
 
-function svg(height: number, label: string, body: string) {
-  return `<svg class="exon-figure" viewBox="0 0 ${WIDTH} ${height}" role="img" aria-label="${esc(label)}"><style>${STYLE}</style>${body}</svg>`
+function svg(width: number, height: number, label: string, body: string) {
+  return `<svg class="exon-figure" viewBox="0 0 ${width} ${height}" role="img" aria-label="${esc(label)}"><style>${STYLE}</style>${body}</svg>`
 }
 
-/** The canonical mRNA, the one that skips `exon`, and what the protein loses. */
+function splicedExons(transcript: GeneTranscript) {
+  const ordered =
+    transcript.strand === '-'
+      ? [...transcript.exons].sort((p, q) => q[0] - p[0])
+      : [...transcript.exons].sort((p, q) => p[0] - q[0])
+  const lengths = ordered.map(([s, e]) => e - s + 1)
+  const starts = lengths.map((_, i) =>
+    lengths.slice(0, i).reduce((sum, n) => sum + n, 0),
+  )
+  const codingStart = transcript.cds
+    ? transcript.strand === '-'
+      ? transcript.cds[1]
+      : transcript.cds[0]
+    : null
+  const index = ordered.findIndex(
+    ([s, e]) => codingStart !== null && s <= codingStart && codingStart <= e,
+  )
+  const codingExon = ordered[index]
+  const firstCoding =
+    codingExon && codingStart !== null
+      ? (starts[index] ?? 0) +
+        (transcript.strand === '-'
+          ? codingExon[1] - codingStart
+          : codingStart - codingExon[0])
+      : 0
+  return {
+    lengths,
+    starts,
+    total: lengths.reduce((sum, n) => sum + n, 0),
+    firstCoding,
+  }
+}
+
+/**
+ * The canonical mRNA and the one that skips `exon`, spliced and drawn to the
+ * same scale, each over the protein it encodes, aligned codon by codon.
+ */
 export function exonSkipFigure(
   record: GeneRecord,
   transcripts: GeneTranscript[],
   exon: number,
   reported: Reported,
 ) {
-  const { canonical, skip, highlight, x, glyph, label, row } = geometry(
-    record,
-    transcripts,
-    exon,
-  )
+  const { canonical, skip } = geometry(record, transcripts, exon)
   const junctions = record.exons?.junctions ?? []
   const [lostFrom, lostTo] = residuesOfExon(junctions, exon)
-  const exonBases = (junctions[exon - 1] ?? 0) - (junctions[exon - 2] ?? 0)
+  const codedBefore = junctions[exon - 2] ?? 0
+  const codedThrough = junctions[exon - 1] ?? 0
+  const exonBases = codedThrough - codedBefore
   const lost = skip?.inFrame ? exonBases / 3 : lostTo - lostFrom + 1
+  const fused = Boolean(skip?.inFrame) && codedBefore % 3 !== 0
   const domain = record.features.find(
     f => f.type === 'Domain' && f.start <= lostTo && f.end >= lostFrom,
   )
-  const proteinX = (residue: number) =>
-    LEFT + ((residue - 1) / record.length) * (RIGHT - LEFT)
-  const shiftedX = (residue: number) =>
-    proteinX(residue > lostTo ? residue - lost : residue)
-  const bar = (
-    y: number,
-    from: number,
-    to: number,
-    fill: string,
-    shifted: boolean,
-  ) => {
-    const place = shifted ? shiftedX : proteinX
-    return `<rect x="${place(from)}" y="${y - 9}" width="${place(to + 1) - place(from)}" height="18" fill="${fill}" />`
-  }
-  const bracket = (y: number, from: number, to: number, text: string) =>
-    `<path d="M${proteinX(from)} ${y - 8} V${y - 14} H${proteinX(to + 1)} V${y - 8}" fill="none" stroke="var(--text)" stroke-width="1.5" /><text x="${proteinX(from)}" y="${y - 20}" class="small">${esc(text)}</text>`
-  const top = 116
-  const canonicalY = top + 64
-  const skipY = canonicalY + 112
-  const proteinY = skipY + 104
-  const bottom = proteinY + 78
-  const grey = 'var(--text-2)'
+  const mrna = canonical ? splicedExons(canonical) : null
+  const width = 940
+  const left = 40
+  const right = 900
+  const x = (position: number) =>
+    left + (position / (mrna?.total ?? 1)) * (right - left)
+  const codingX = (nucleotide: number) =>
+    x((mrna?.firstCoding ?? 0) + nucleotide)
+  const residueX = (residue: number) => codingX(3 * (residue - 1))
+  const skippedStart = mrna?.starts[exon - 1] ?? 0
+  const skippedLength = mrna?.lengths[exon - 1] ?? 0
+  const gapFrom = x(skippedStart)
+  const gapTo = x(skippedStart + skippedLength)
+  const codingFrom = mrna?.firstCoding ?? 0
+  const codingTo = codingFrom + 3 * record.length
   const orange = 'var(--caution)'
-  const arc =
-    skip && canonical && highlight
-      ? (() => {
-          const before = canonical.exons[exon - 2]
-          const after = canonical.exons[exon]
-          return before && after
-            ? `<path d="M${x(before[1])} ${skipY - CODING / 2} Q ${(x(before[1]) + x(after[0])) / 2} ${skipY - 56} ${x(after[0])} ${skipY - CODING / 2}" fill="none" stroke="${orange}" stroke-width="2.5" /><text x="${(x(highlight[0]) + x(highlight[1])) / 2}" y="${skipY - 60}" class="small mid">exon ${exon - 1} joins exon ${exon + 1}</text>`
-            : ''
-        })()
-      : ''
-  const ghost = highlight
-    ? `<rect x="${x(highlight[0])}" y="${skipY - CODING / 2}" width="${x(highlight[1] + 1) - x(highlight[0])}" height="${CODING}" fill="none" stroke="${orange}" stroke-width="2" stroke-dasharray="4 3" /><text x="${(x(highlight[0]) + x(highlight[1])) / 2}" y="${skipY + 34}" class="small mid">exon ${exon}: ${highlight[1] - highlight[0] + 1} nt, ${skip?.inFrame ? 'in frame' : 'out of frame'}, left out</text>`
+  const exonBoxes = (y: number, leaveOut: boolean) =>
+    (mrna?.lengths ?? [])
+      .map((length, i) => {
+        const from = mrna?.starts[i] ?? 0
+        const to = from + length
+        const pieces: [number, number, number][] = [
+          [from, Math.min(to, codingFrom), 16],
+          [Math.max(from, codingFrom), Math.min(to, codingTo), 32],
+          [Math.max(from, codingTo), to, 16],
+        ]
+        const skipped = i === exon - 1
+        return pieces
+          .filter(([a, b]) => b > a)
+          .map(([a, b, h]) =>
+            skipped && leaveOut
+              ? `<rect x="${x(a)}" y="${y - h / 2}" width="${x(b) - x(a)}" height="${h}" fill="${orange}" fill-opacity="0.1" stroke="${orange}" stroke-width="2" stroke-dasharray="5 4" />`
+              : `<rect x="${x(a)}" y="${y - h / 2}" width="${x(b) - x(a)}" height="${h}" fill="${skipped ? orange : 'var(--text-2)'}" stroke="var(--surface)" stroke-width="1.5" />`,
+          )
+          .join('')
+      })
+      .join('')
+  const numbers = (y: number) =>
+    (mrna?.lengths ?? [])
+      .map(
+        (length, i) =>
+          `<text x="${x((mrna?.starts[i] ?? 0) + length / 2)}" y="${y}" class="exon-number${i === exon - 1 ? ' lacks' : ''}">${i + 1}</text>`,
+      )
+      .join('')
+  const bar = (y: number, from: number, to: number, fill: string) =>
+    `<rect x="${codingX(from)}" y="${y - 10}" width="${codingX(to) - codingX(from)}" height="20" fill="${fill}" />`
+  const heading = (y: number, title: string, detail: string) =>
+    `<text x="${left}" y="${y}" class="name">${esc(title)}<tspan class="small" dx="12">${esc(detail)}</tspan></text>`
+  const canonicalY = 196
+  const canonicalProteinY = canonicalY + 46
+  const skipY = canonicalProteinY + 156
+  const skipProteinY = skipY + 46
+  const bottom = skipProteinY + (fused ? 64 : 40)
+  const column = `<rect x="${gapFrom}" y="${canonicalY - 44}" width="${gapTo - gapFrom}" height="${skipProteinY + 14 - canonicalY + 44}" fill="${orange}" fill-opacity="0.07" />`
+  const canonicalRows = canonical
+    ? `${heading(128, canonical.name, `${unversioned(canonical.id)}, MANE Select, UniProt's canonical`)}${numbers(canonicalY - 26)}${exonBoxes(canonicalY, false)}${bar(canonicalProteinY, 0, codedBefore, 'var(--chain)')}${bar(canonicalProteinY, codedBefore, codedThrough, orange)}${bar(canonicalProteinY, codedThrough, 3 * record.length, 'var(--chain)')}<text x="${(gapFrom + gapTo) / 2}" y="${canonicalProteinY + 5}" class="bar-label">residues ${lostFrom}–${lostTo}</text><text x="${codingX(3 * record.length) - 10}" y="${canonicalProteinY + 6}" class="length">${record.length} residues</text>${domain ? `<path d="M${residueX(domain.start)} ${canonicalProteinY + 14} v6 H${residueX(domain.end + 1)} v-6" fill="none" stroke="var(--text-2)" stroke-width="1.5" /><text x="${residueX(domain.start)}" y="${canonicalProteinY + 40}" class="small">${esc(domain.description)}, ${domain.start}–${domain.end}</text>` : ''}`
     : ''
-  const proteins = `<line x1="64" y1="${proteinY - 46}" x2="${WIDTH - 64}" y2="${proteinY - 46}" stroke="${orange}" stroke-opacity="0.4" stroke-width="1.5" />${label(`${record.gene} protein`, `${record.length} residues, ${lost} lost without exon ${exon}`, proteinY + 4)}${domain ? bracket(proteinY, domain.start, domain.end, `${domain.description} (${domain.start}–${domain.end})`) : ''}${bar(proteinY, 1, lostFrom - 1, grey, false)}${bar(proteinY, lostFrom, lostTo, orange, false)}${bar(proteinY, lostTo + 1, record.length, grey, false)}<text x="${(proteinX(lostFrom) + proteinX(lostTo + 1)) / 2}" y="${proteinY + 4.5}" class="bar-label">residues ${lostFrom}–${lostTo}</text>${bar(proteinY + 42, 1, lostFrom - 1, grey, true)}${bar(proteinY + 42, lostTo + 1, record.length, grey, true)}<line x1="${shiftedX(lostTo + 1)}" x2="${shiftedX(lostTo + 1)}" y1="${proteinY + 30}" y2="${proteinY + 54}" stroke="${orange}" stroke-width="2.5" /><text x="${shiftedX(record.length + 1) + 10}" y="${proteinY + 47}" class="small">${record.length - lost} residues, in frame</text>`
-  const panel =
-    skip && canonical
-      ? `<rect x="40" y="${top}" width="${WIDTH - 70}" height="${bottom - top}" rx="28" fill="${orange}" fill-opacity="0.06" stroke="${orange}" stroke-width="2.5" />${row(canonical, canonicalY)}${label(`${record.gene} without exon ${exon}`, reported.cite, skipY)}${ghost}${glyph(skip.exons, skip.cds, skipY, true)}${arc}${proteins}`
+  const skipRows =
+    skip && mrna
+      ? `${heading(skipY - 82, `${record.gene} without exon ${exon}`, reported.cite)}${exonBoxes(skipY, true)}<path d="M${gapFrom} ${skipY - 16} C ${gapFrom + 10} ${skipY - 58}, ${gapTo - 10} ${skipY - 58}, ${gapTo} ${skipY - 16}" fill="none" stroke="${orange}" stroke-width="2.5" /><text x="${gapTo + 8}" y="${skipY - 34}" class="note">exon ${exon - 1} joins exon ${exon + 1}</text><text x="${(gapFrom + gapTo) / 2}" y="${skipY + 5}" class="mid">${skippedLength} nt</text>${bar(skipProteinY, 0, codedBefore, 'var(--chain)')}<rect x="${gapFrom}" y="${skipProteinY - 10}" width="${gapTo - gapFrom}" height="20" fill="none" stroke="${orange}" stroke-width="2" stroke-dasharray="5 4" />${bar(skipProteinY, codedThrough, 3 * record.length, 'var(--chain)')}<text x="${(gapFrom + gapTo) / 2}" y="${skipProteinY + 5}" class="mid">${lost} fewer</text><text x="${codingX(3 * record.length) - 10}" y="${skipProteinY + 6}" class="length">${record.length - lost} residues, ${skip.inFrame ? 'in frame' : 'out of frame'}</text>${fused ? `<text x="${gapFrom}" y="${skipProteinY + 36}" class="small lacks">codons ${lostFrom} and ${lostTo} fuse into one</text>` : ''}`
       : ''
   return svg(
-    bottom + 20,
-    `${record.gene} drawn twice: the canonical transcript with exon ${exon}, and the mRNA without it, which leaves ${lost} residues out of the protein`,
-    `<text x="40" y="52" class="title">${esc(record.gene)} without exon ${exon}: ${lost} residues fewer, ${skip?.inFrame ? 'in frame' : 'out of frame'}</text><text x="40" y="86" class="subtitle">${esc(reported.summary)}</text>${panel}`,
+    width,
+    bottom,
+    `${record.gene} drawn twice as spliced mRNA: the canonical transcript with exon ${exon}, and the mRNA without it, each over its protein; leaving out exon ${exon}'s ${skippedLength} nucleotides, in frame, removes ${lost} residues`,
+    `<text x="${left}" y="50" class="title">${esc(record.gene)} without exon ${exon}: ${lost} residues fewer, ${skip?.inFrame ? 'in frame' : 'out of frame'}</text><text x="${left}" y="82" class="lede">${esc(reported.summary)}</text>${column}${canonicalRows}${skipRows}`,
   )
 }
 
@@ -261,6 +321,7 @@ export function transcriptSetsFigure(
       ? `None of the ${transcripts.length} joins exon ${exon - 1} to exon ${exon + 1}`
       : `${across.map(t => t.name).join(', ')} joins exon ${exon - 1} to exon ${exon + 1}`
   return svg(
+    WIDTH,
     frameBottom + 56,
     `The ${transcripts.length} transcripts GENCODE 49 lists for ${record.gene}, of which the ${coding.length} complete protein-coding ones are UniProt's isoforms, the rest typed ${types.toLowerCase()}`,
     `<text x="40" y="36" class="subtitle">GENCODE 49's ${transcripts.length} transcripts of ${esc(record.gene)}, to scale on ${esc(record.locus?.split(':')[0] ?? '')}; tall boxes are coding, short boxes are UTR, exon ${exon} in orange</text>${sets}${rows}<text x="40" y="${frameBottom + 38}" class="note">${esc(footer)}</text>`,

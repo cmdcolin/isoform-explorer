@@ -155,9 +155,12 @@ test('exon 2 of CD19 spans residues 30 to 119, and its 89 codons are what the he
     2,
     CD19_REPORTED,
   )
-  expect(svg).toContain('exon 2: 267 nt, in frame, left out')
-  expect(svg).toContain('556 residues, 89 lost without exon 2')
+  expect(svg).toContain('89 residues fewer, in frame')
+  expect(svg).toContain('residues 30–119')
+  expect(svg).toContain('267 nt')
+  expect(svg).toContain('89 fewer')
   expect(svg).toContain('467 residues, in frame')
+  expect(svg).toContain('codons 30 and 119 fuse into one')
 })
 
 test('no GENCODE 49 transcript of CD19 joins exon 1 to exon 3', () => {
