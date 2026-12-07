@@ -179,6 +179,41 @@ async function medianTpm(symbol: string) {
   }))
 }
 
+export const MIN_SAMPLE_READS = 10
+
+export function quantile(sorted: number[], q: number) {
+  const position = (sorted.length - 1) * q
+  const below = sorted[Math.floor(position)] ?? 0
+  const above = sorted[Math.ceil(position)] ?? below
+  return below + (above - below) * (position - Math.floor(position))
+}
+
+export function samplePsi(
+  isoform: (readonly [number, number])[],
+  canonical: (readonly [number, number])[],
+) {
+  const canonicalBy = new Map(canonical)
+  const isoformBy = new Map(isoform)
+  return [...new Set([...isoformBy.keys(), ...canonicalBy.keys()])]
+    .map(rail => {
+      const own = isoformBy.get(rail) ?? 0
+      return { own, total: own + (canonicalBy.get(rail) ?? 0) }
+    })
+    .filter(({ total }) => total >= MIN_SAMPLE_READS)
+    .map(({ own, total }) => own / total)
+    .toSorted((a, b) => a - b)
+}
+
+export function psiSpread(psi: number[]) {
+  return psi.length
+    ? {
+        samples: psi.length,
+        low: quantile(psi, 0.25),
+        high: quantile(psi, 0.75),
+      }
+    : null
+}
+
 function sumBy<T>(items: T[], value: (item: T) => number) {
   return items.reduce((sum, item) => sum + value(item), 0)
 }
@@ -252,6 +287,12 @@ async function expressionCase(
           ([, reads]) => reads,
         ),
         isoformSamples: inTissue(isoformReads, name).length,
+        psi: psiSpread(
+          samplePsi(
+            inTissue(isoformReads, name),
+            inTissue(canonicalReads, name),
+          ),
+        ),
         junctionReads: Object.fromEntries(
           differingReads.map(([key, reads]) => [
             key,

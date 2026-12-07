@@ -12,15 +12,17 @@ heroAlt:
   'Two dot plots of an isoform’s share of its gene across twelve GTEx tissues,
   each measured two ways: blue circles for the share of reads at a shared splice
   site that use the isoform’s junction, orange diamonds for its share of median
-  transcript TPM. For APP695 the two agree, at 50–79% in the three brain regions
-  and under 6% elsewhere. For NDUFC2 isoform 4 the diamonds sit near 40% in
-  every tissue while the circles sit at 0%.'
+  transcript TPM, with a bar behind each circle for the middle half of samples.
+  For APP695 the two agree, at 50–79% in the three brain regions and under 6%
+  elsewhere. For NDUFC2 isoform 4 the diamonds sit near 40% in every tissue
+  while the circles sit at 0%.'
 ---
 
 import Html from '../../components/Html.astro'
 import { FIGURE_TISSUES } from '../../lib/expression-figure.ts'
 import {
   FETCHED,
+  MIN_SAMPLE_READS,
   expressionOf,
   largestTpmShare,
   share,
@@ -65,8 +67,11 @@ recount's realignment of the GTEx v8 samples through
 [Snaptron](https://snaptron.cs.jhu.edu/), grouped by tissue. The counts are our own tally of public
 data on {FETCHED}, and `pnpm expression` in the repository reproduces it.
 
-In the chart above, blue circles are the junction share and orange diamonds the
-TPM share. The sashimi plots below draw those junctions, and the canonical's
+In the chart above, blue circles are the junction share, pooled over a tissue's
+samples, and orange diamonds the TPM share. The pale blue bar behind each circle
+runs from the 25th to the 75th percentile of the junction share in single
+samples, counting samples with at least {MIN_SAMPLE_READS} reads at the shared
+splice site. The sashimi plots below draw those junctions, and the canonical's
 other junctions between the exons shown, as arcs labelled with the reads that
 cross them, in three of the tissues.
 
@@ -149,6 +154,23 @@ Whatever the cause, a TPM table alone would have made a rarely seen isoform look
 like the major form.
 
 <Html html={shareTable(ndufc2, FIGURE_TISSUES)} />
+
+## Why not test for differential transcript usage
+
+Tools that test for differential transcript usage between tissues, such as
+DRIMSeq, DEXSeq and satuRn, start from transcript estimates like GTEx's. On
+NDUFC2 they would find little difference between tissues, since TPM puts
+isoform 4 near 40% in all of them, and nothing in the test questions that 40%. On PKM they
+would start from M1 at no more than {largestTpmShare(pkm)} of the gene in any
+tissue. A test asks whether a share changes between conditions, not whether the
+share is right.
+
+Tools that count split reads instead, such as LeafCutter, rMATS and MAJIQ, start
+from the same junctions as this post, and LeafCutter has been run across GTEx
+tissues ([Li et al., 2018](https://doi.org/10.1038/s41588-017-0004-9)). With
+hundreds of samples per tissue, APP's difference between brain and liver would
+pass such a test easily. The bars in the chart show how far apart the samples
+sit, which says more than the p-value would.
 
 ## The worked examples
 

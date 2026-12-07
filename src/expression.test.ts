@@ -3,7 +3,10 @@ import { describe, expect, it } from 'vitest'
 import {
   definingJunctions,
   differingIntrons,
+  psiSpread,
+  quantile,
   readsBySample,
+  samplePsi,
   tissueKey,
 } from './expression.ts'
 import type { Structure } from './types.ts'
@@ -110,6 +113,46 @@ describe('differingIntrons', () => {
         [201, 499],
         [601, 699],
       ],
+    })
+  })
+})
+
+describe('samplePsi', () => {
+  it('pairs reads by sample and drops samples under the read minimum', () => {
+    expect(
+      samplePsi(
+        [
+          [1, 5],
+          [2, 2],
+          [4, 20],
+        ],
+        [
+          [1, 15],
+          [2, 3],
+          [3, 10],
+        ],
+      ),
+    ).toEqual([0, 0.25, 1])
+  })
+})
+
+describe('quantile', () => {
+  it('interpolates between sorted values', () => {
+    expect(quantile([0, 1, 2, 3], 0.5)).toBe(1.5)
+    expect(quantile([0, 1, 2, 3, 4], 0.25)).toBe(1)
+  })
+})
+
+describe('psiSpread', () => {
+  it('is null without samples', () => {
+    expect(psiSpread([])).toBeNull()
+  })
+
+  it('gives the quartiles and sample count', () => {
+    expect(psiSpread([0, 0.5, 1])).toEqual({
+      samples: 3,
+      low: 0.25,
+      high: 0.75,
     })
   })
 })

@@ -3,7 +3,12 @@ import { join } from 'node:path'
 
 import type { Junctions } from '../../src/expression.ts'
 import { esc } from './html.ts'
-import { type TissueShare, junctionShare, percent } from './share-chart.ts'
+import {
+  type TissueShare,
+  junctionShare,
+  percent,
+  psiRange,
+} from './share-chart.ts'
 
 export interface ExpressionCase {
   page: string
@@ -35,6 +40,8 @@ const expression: Expression = JSON.parse(
     'utf8',
   ),
 )
+
+export { MIN_SAMPLE_READS } from '../../src/expression.ts'
 
 export const FETCHED = expression.fetched
 
@@ -72,8 +79,8 @@ export function shareTable(c: ExpressionCase, names: Map<string, string>) {
   const rows = tissuesNamed(c, [...names.keys()])
     .map(t => {
       const value = junctionShare(t)
-      return `<tr><td>${esc(names.get(t.tissue) ?? t.tissue)}</td><td>${t.isoformReads.toLocaleString()}</td><td>${t.canonicalReads.toLocaleString()}</td><td>${value === null ? '–' : percent(value)}</td><td>${t.tpmShare === null ? '–' : percent(t.tpmShare)}</td></tr>`
+      return `<tr><td>${esc(names.get(t.tissue) ?? t.tissue)}</td><td>${t.isoformReads.toLocaleString()}</td><td>${t.canonicalReads.toLocaleString()}</td><td>${value === null ? '–' : percent(value)}</td><td>${t.psi ? psiRange(t.psi) : '–'}</td><td>${t.tpmShare === null ? '–' : percent(t.tpmShare)}</td></tr>`
     })
     .join('')
-  return `<div class="table-wrap"><table class="share-table"><caption>${esc(c.gene)} ${esc(c.isoform)} in GTEx v8, by tissue</caption><thead><tr><th>Tissue</th><th>Isoform junction reads</th><th>Canonical junction reads</th><th>Junction share</th><th>TPM share</th></tr></thead><tbody>${rows}</tbody></table></div>`
+  return `<div class="table-wrap"><table class="share-table"><caption>${esc(c.gene)} ${esc(c.isoform)} in GTEx v8, by tissue</caption><thead><tr><th>Tissue</th><th>Isoform junction reads</th><th>Canonical junction reads</th><th>Junction share</th><th>Middle half of samples</th><th>TPM share</th></tr></thead><tbody>${rows}</tbody></table></div>`
 }

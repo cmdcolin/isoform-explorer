@@ -57,6 +57,11 @@
      "isoformReads": 7085,
      "canonicalReads": 339158,
      "isoformSamples": 722,
+     "psi": {
+      "samples": 731,
+      "low": 0.01337665259046431,
+      "high": 0.025146706687801425
+     },
      "junctionReads": {
       "25982478-26021839": 7085,
       "25982478-25997359": 312004,
@@ -71,6 +76,11 @@
      "isoformReads": 5291,
      "canonicalReads": 263862,
      "isoformSamples": 561,
+     "psi": {
+      "samples": 562,
+      "low": 0.014362672541392724,
+      "high": 0.024849882785188435
+     },
      "junctionReads": {
       "25982478-26021839": 5291,
       "25982478-25997359": 231408,
@@ -85,6 +95,11 @@
      "isoformReads": 5709,
      "canonicalReads": 187949,
      "isoformSamples": 268,
+     "psi": {
+      "samples": 274,
+      "low": 0.021699842849659506,
+      "high": 0.03646236515330536
+     },
      "junctionReads": {
       "25982478-26021839": 5709,
       "25982478-25997359": 58602,
@@ -99,6 +114,11 @@
      "isoformReads": 10139,
      "canonicalReads": 288023,
      "isoformSamples": 452,
+     "psi": {
+      "samples": 452,
+      "low": 0.02677080019090041,
+      "high": 0.04035571550915542
+     },
      "junctionReads": {
       "25982478-26021839": 10139,
       "25982478-25997359": 274021,
@@ -113,6 +133,11 @@
      "isoformReads": 2894,
      "canonicalReads": 107848,
      "isoformSamples": 251,
+     "psi": {
+      "samples": 252,
+      "low": 0.01840513794482207,
+      "high": 0.03256045793671212
+     },
      "junctionReads": {
       "25982478-26021839": 2894,
       "25982478-25997359": 99844,
@@ -127,6 +152,11 @@
      "isoformReads": 8830,
      "canonicalReads": 364046,
      "isoformSamples": 690,
+     "psi": {
+      "samples": 693,
+      "low": 0.01729106628242075,
+      "high": 0.02919020715630885
+     },
      "junctionReads": {
       "25982478-26021839": 8830,
       "25982478-25997359": 363128,
@@ -141,6 +171,11 @@
      "isoformReads": 218,
      "canonicalReads": 9608,
      "isoformSamples": 20,
+     "psi": {
+      "samples": 21,
+      "low": 0.016453382084095063,
+      "high": 0.027777777777777776
+     },
      "junctionReads": {
       "25982478-26021839": 218,
       "25982478-25997359": 8740,
@@ -155,6 +190,11 @@
      "isoformReads": 32023,
      "canonicalReads": 58551,
      "isoformSamples": 163,
+     "psi": {
+      "samples": 163,
+      "low": 0.26602781163935163,
+      "high": 0.4080758189800743
+     },
      "junctionReads": {
       "25982478-26021839": 32023,
       "25982478-25997359": 15721,
@@ -169,6 +209,11 @@
      "isoformReads": 84534,
      "canonicalReads": 70197,
      "isoformSamples": 201,
+     "psi": {
+      "samples": 201,
+      "low": 0.35006784260515605,
+      "high": 0.6016042780748663
+     },
      "junctionReads": {
       "25982478-26021839": 84534,
       "25982478-25997359": 16443,
@@ -183,6 +228,11 @@
      "isoformReads": 66035,
      "canonicalReads": 127286,
      "isoformSamples": 273,
+     "psi": {
+      "samples": 273,
+      "low": 0.23222748815165878,
+      "high": 0.3924050632911392
+     },
      "junctionReads": {
       "25982478-26021839": 66035,
       "25982478-25997359": 29047,
@@ -197,6 +247,11 @@
      "isoformReads": 165914,
      "canonicalReads": 53712,
      "isoformSamples": 250,
+     "psi": {
+      "samples": 250,
+      "low": 0.7183534589602207,
+      "high": 0.7986011729830569
+     },
      "junctionReads": {
       "25982478-26021839": 165914,
       "25982478-25997359": 9259,
@@ -211,6 +266,11 @@
      "isoformReads": 60869,
      "canonicalReads": 23751,
      "isoformSamples": 285,
+     "psi": {
+      "samples": 285,
+      "low": 0.6666666666666666,
+      "high": 0.7722419928825622
+     },
      "junctionReads": {
       "25982478-26021839": 60869,
       "25982478-25997359": 6306,
@@ -225,6 +285,11 @@
      "isoformReads": 60042,
      "canonicalReads": 57585,
      "isoformSamples": 286,
+     "psi": {
+      "samples": 286,
+      "low": 0.37054296856864294,
+      "high": 0.5669948878819566
+     },
      "junctionReads": {
       "25982478-26021839": 60042,
       "25982478-25997359": 14451,
@@ -239,6 +304,11 @@
      "isoformReads": 181768,
      "canonicalReads": 117703,
      "isoformSamples": 224,
+     "psi": {
+      "samples": 224,
+      "low": 0.47402991785014253,
+      "high": 0.6400355554675197
+     },
      "junctionReads": {
       "25982478-26021839": 181768,
       "25982478-25997359": 18784,
@@ -253,6 +323,11 @@
      "isoformReads": 54626,
      "canonicalReads": 92755,
      "isoformSamples": 220,
+     "psi": {
+      "samples": 219,
+      "low": 0.2771106473043683,
+      "high": 0.41806770809473637
+     },
      "junctionReads": {
       "25982478-26021839": 54626,
       "25982478-25997359": 21410,
@@ -267,6 +342,11 @@
      "isoformReads": 96964,
      "canonicalReads": 83365,
      "isoformSamples": 221,
+     "psi": {
+      "samples": 221,
+      "low": 0.3888888888888889,
+      "high": 0.6180790960451977
+     },
      "junctionReads": {
       "25982478-26021839": 96964,
       "25982478-25997359": 21368,
@@ -281,6 +361,11 @@
      "isoformReads": 80837,
      "canonicalReads": 134298,
      "isoformSamples": 262,
+     "psi": {
+      "samples": 262,
+      "low": 0.27729190152369176,
+      "high": 0.40079064529052055
+     },
      "junctionReads": {
       "25982478-26021839": 80837,
       "25982478-25997359": 24216,
@@ -295,6 +380,11 @@
      "isoformReads": 46464,
      "canonicalReads": 92834,
      "isoformSamples": 221,
+     "psi": {
+      "samples": 221,
+      "low": 0.24074074074074073,
+      "high": 0.3697674418604651
+     },
      "junctionReads": {
       "25982478-26021839": 46464,
       "25982478-25997359": 21223,
@@ -309,6 +399,11 @@
      "isoformReads": 63853,
      "canonicalReads": 95702,
      "isoformSamples": 171,
+     "psi": {
+      "samples": 171,
+      "low": 0.3584100306789383,
+      "high": 0.4354204963235294
+     },
      "junctionReads": {
       "25982478-26021839": 63853,
       "25982478-25997359": 19946,
@@ -323,6 +418,11 @@
      "isoformReads": 43353,
      "canonicalReads": 67458,
      "isoformSamples": 154,
+     "psi": {
+      "samples": 154,
+      "low": 0.27535566773749426,
+      "high": 0.4158066735466116
+     },
      "junctionReads": {
       "25982478-26021839": 43353,
       "25982478-25997359": 16842,
@@ -337,6 +437,11 @@
      "isoformReads": 5114,
      "canonicalReads": 252750,
      "isoformSamples": 476,
+     "psi": {
+      "samples": 482,
+      "low": 0.01453684199814798,
+      "high": 0.024841215316237397
+     },
      "junctionReads": {
       "25982478-26021839": 5114,
       "25982478-25997359": 206747,
@@ -351,6 +456,11 @@
      "isoformReads": 12616,
      "canonicalReads": 502606,
      "isoformSamples": 519,
+     "psi": {
+      "samples": 520,
+      "low": 0.018951580694404998,
+      "high": 0.02805189621880507
+     },
      "junctionReads": {
       "25982478-26021839": 12616,
       "25982478-25997359": 351520,
@@ -365,6 +475,11 @@
      "isoformReads": 3201,
      "canonicalReads": 37784,
      "isoformSamples": 181,
+     "psi": {
+      "samples": 185,
+      "low": 0.06050955414012739,
+      "high": 0.09243697478991597
+     },
      "junctionReads": {
       "25982478-26021839": 3201,
       "25982478-25997359": 4944,
@@ -379,6 +494,11 @@
      "isoformReads": 37,
      "canonicalReads": 508,
      "isoformSamples": 25,
+     "psi": {
+      "samples": 2,
+      "low": 0.1074561403508772,
+      "high": 0.2814327485380117
+     },
      "junctionReads": {
       "25982478-26021839": 37,
       "25982478-25997359": 378,
@@ -393,6 +513,11 @@
      "isoformReads": 62,
      "canonicalReads": 2371,
      "isoformSamples": 9,
+     "psi": {
+      "samples": 9,
+      "low": 0.020080321285140562,
+      "high": 0.039473684210526314
+     },
      "junctionReads": {
       "25982478-26021839": 62,
       "25982478-25997359": 2219,
@@ -407,6 +532,11 @@
      "isoformReads": 87,
      "canonicalReads": 3071,
      "isoformSamples": 9,
+     "psi": {
+      "samples": 10,
+      "low": 0.020081355426183015,
+      "high": 0.031233978608680282
+     },
      "junctionReads": {
       "25982478-26021839": 87,
       "25982478-25997359": 2646,
@@ -421,6 +551,11 @@
      "isoformReads": 4718,
      "canonicalReads": 140891,
      "isoformSamples": 385,
+     "psi": {
+      "samples": 389,
+      "low": 0.02145922746781116,
+      "high": 0.04
+     },
      "junctionReads": {
       "25982478-26021839": 4718,
       "25982478-25997359": 129569,
@@ -435,6 +570,11 @@
      "isoformReads": 6714,
      "canonicalReads": 201954,
      "isoformSamples": 433,
+     "psi": {
+      "samples": 433,
+      "low": 0.02342786683107275,
+      "high": 0.040160642570281124
+     },
      "junctionReads": {
       "25982478-26021839": 6714,
       "25982478-25997359": 116226,
@@ -449,6 +589,11 @@
      "isoformReads": 3826,
      "canonicalReads": 163993,
      "isoformSamples": 395,
+     "psi": {
+      "samples": 399,
+      "low": 0.014690467381921323,
+      "high": 0.03048266368407468
+     },
      "junctionReads": {
       "25982478-26021839": 3826,
       "25982478-25997359": 158657,
@@ -463,6 +608,11 @@
      "isoformReads": 2375,
      "canonicalReads": 118866,
      "isoformSamples": 558,
+     "psi": {
+      "samples": 624,
+      "low": 0.010869565217391304,
+      "high": 0.028056149832976766
+     },
      "junctionReads": {
       "25982478-26021839": 2375,
       "25982478-25997359": 76228,
@@ -477,6 +627,11 @@
      "isoformReads": 5345,
      "canonicalReads": 272043,
      "isoformSamples": 551,
+     "psi": {
+      "samples": 553,
+      "low": 0.013675213675213675,
+      "high": 0.02586206896551724
+     },
      "junctionReads": {
       "25982478-26021839": 5345,
       "25982478-25997359": 262451,
@@ -491,6 +646,11 @@
      "isoformReads": 82,
      "canonicalReads": 2918,
      "isoformSamples": 9,
+     "psi": {
+      "samples": 9,
+      "low": 0.01652892561983471,
+      "high": 0.03571428571428571
+     },
      "junctionReads": {
       "25982478-26021839": 82,
       "25982478-25997359": 2882,
@@ -505,6 +665,11 @@
      "isoformReads": 7926,
      "canonicalReads": 169233,
      "isoformSamples": 446,
+     "psi": {
+      "samples": 450,
+      "low": 0.03322271386430679,
+      "high": 0.05420055673959376
+     },
      "junctionReads": {
       "25982478-26021839": 7926,
       "25982478-25997359": 143100,
@@ -519,6 +684,11 @@
      "isoformReads": 5364,
      "canonicalReads": 127299,
      "isoformSamples": 461,
+     "psi": {
+      "samples": 490,
+      "low": 0.023857142857142855,
+      "high": 0.04965948211345607
+     },
      "junctionReads": {
       "25982478-26021839": 5364,
       "25982478-25997359": 106481,
@@ -533,6 +703,11 @@
      "isoformReads": 1152,
      "canonicalReads": 37388,
      "isoformSamples": 89,
+     "psi": {
+      "samples": 93,
+      "low": 0.02154398563734291,
+      "high": 0.03506650544135429
+     },
      "junctionReads": {
       "25982478-26021839": 1152,
       "25982478-25997359": 20148,
@@ -547,6 +722,11 @@
      "isoformReads": 37,
      "canonicalReads": 1456,
      "isoformSamples": 4,
+     "psi": {
+      "samples": 4,
+      "low": 0.017950640671455256,
+      "high": 0.03353906123111905
+     },
      "junctionReads": {
       "25982478-26021839": 37,
       "25982478-25997359": 921,
@@ -561,6 +741,11 @@
      "isoformReads": 384,
      "canonicalReads": 27078,
      "isoformSamples": 145,
+     "psi": {
+      "samples": 249,
+      "low": 0,
+      "high": 0.024096385542168676
+     },
      "junctionReads": {
       "25982478-26021839": 384,
       "25982478-25997359": 17337,
@@ -575,6 +760,11 @@
      "isoformReads": 7651,
      "canonicalReads": 307048,
      "isoformSamples": 646,
+     "psi": {
+      "samples": 655,
+      "low": 0.017138838588391412,
+      "high": 0.031413612565445025
+     },
      "junctionReads": {
       "25982478-26021839": 7651,
       "25982478-25997359": 257674,
@@ -589,6 +779,11 @@
      "isoformReads": 2927,
      "canonicalReads": 97866,
      "isoformSamples": 174,
+     "psi": {
+      "samples": 178,
+      "low": 0.02120897944464479,
+      "high": 0.03337971552257266
+     },
      "junctionReads": {
       "25982478-26021839": 2927,
       "25982478-25997359": 39398,
@@ -603,6 +798,11 @@
      "isoformReads": 1688,
      "canonicalReads": 78500,
      "isoformSamples": 623,
+     "psi": {
+      "samples": 879,
+      "low": 0,
+      "high": 0.02989543301456788
+     },
      "junctionReads": {
       "25982478-26021839": 1688,
       "25982478-25997359": 68869,
@@ -617,6 +817,11 @@
      "isoformReads": 7658,
      "canonicalReads": 250137,
      "isoformSamples": 652,
+     "psi": {
+      "samples": 659,
+      "low": 0.021082353127926726,
+      "high": 0.03698005698005698
+     },
      "junctionReads": {
       "25982478-26021839": 7658,
       "25982478-25997359": 200459,
@@ -631,6 +836,11 @@
      "isoformReads": 3161,
      "canonicalReads": 77578,
      "isoformSamples": 192,
+     "psi": {
+      "samples": 195,
+      "low": 0.02757127804756665,
+      "high": 0.048416089299461125
+     },
      "junctionReads": {
       "25982478-26021839": 3161,
       "25982478-25997359": 62808,
@@ -645,6 +855,11 @@
      "isoformReads": 1826,
      "canonicalReads": 75950,
      "isoformSamples": 325,
+     "psi": {
+      "samples": 360,
+      "low": 0.013143530222937256,
+      "high": 0.031128562176165803
+     },
      "junctionReads": {
       "25982478-26021839": 1826,
       "25982478-25997359": 31715,
@@ -659,6 +874,11 @@
      "isoformReads": 5234,
      "canonicalReads": 61985,
      "isoformSamples": 299,
+     "psi": {
+      "samples": 301,
+      "low": 0.056074766355140186,
+      "high": 0.10256410256410256
+     },
      "junctionReads": {
       "25982478-26021839": 5234,
       "25982478-25997359": 33242,
@@ -673,6 +893,11 @@
      "isoformReads": 1509,
      "canonicalReads": 55909,
      "isoformSamples": 242,
+     "psi": {
+      "samples": 263,
+      "low": 0.014796569968983762,
+      "high": 0.037457912457912454
+     },
      "junctionReads": {
       "25982478-26021839": 1509,
       "25982478-25997359": 46010,
@@ -687,6 +912,11 @@
      "isoformReads": 4109,
      "canonicalReads": 217083,
      "isoformSamples": 607,
+     "psi": {
+      "samples": 639,
+      "low": 0.011870352840863928,
+      "high": 0.0246775175773681
+     },
      "junctionReads": {
       "25982478-26021839": 4109,
       "25982478-25997359": 148617,
@@ -701,6 +931,11 @@
      "isoformReads": 6727,
      "canonicalReads": 307046,
      "isoformSamples": 767,
+     "psi": {
+      "samples": 781,
+      "low": 0.01327433628318584,
+      "high": 0.026634382566585957
+     },
      "junctionReads": {
       "25982478-26021839": 6727,
       "25982478-25997359": 215370,
@@ -715,6 +950,11 @@
      "isoformReads": 2052,
      "canonicalReads": 58663,
      "isoformSamples": 190,
+     "psi": {
+      "samples": 193,
+      "low": 0.024444444444444446,
+      "high": 0.043010752688172046
+     },
      "junctionReads": {
       "25982478-26021839": 2052,
       "25982478-25997359": 39829,
@@ -729,6 +969,11 @@
      "isoformReads": 1328,
      "canonicalReads": 34039,
      "isoformSamples": 235,
+     "psi": {
+      "samples": 254,
+      "low": 0.021739130434782608,
+      "high": 0.04948793963077752
+     },
      "junctionReads": {
       "25982478-26021839": 1328,
       "25982478-25997359": 18223,
@@ -743,6 +988,11 @@
      "isoformReads": 3003,
      "canonicalReads": 108060,
      "isoformSamples": 371,
+     "psi": {
+      "samples": 384,
+      "low": 0.01713064713064713,
+      "high": 0.03518103770063456
+     },
      "junctionReads": {
       "25982478-26021839": 3003,
       "25982478-25997359": 83882,
@@ -757,6 +1007,11 @@
      "isoformReads": 16702,
      "canonicalReads": 70283,
      "isoformSamples": 410,
+     "psi": {
+      "samples": 409,
+      "low": 0.15517241379310345,
+      "high": 0.2727272727272727
+     },
      "junctionReads": {
       "25982478-26021839": 16702,
       "25982478-25997359": 32685,
@@ -771,6 +1026,11 @@
      "isoformReads": 10153,
      "canonicalReads": 453970,
      "isoformSamples": 702,
+     "psi": {
+      "samples": 706,
+      "low": 0.015846814705937073,
+      "high": 0.02631578947368421
+     },
      "junctionReads": {
       "25982478-26021839": 10153,
       "25982478-25997359": 279691,
@@ -785,6 +1045,11 @@
      "isoformReads": 1486,
      "canonicalReads": 59611,
      "isoformSamples": 155,
+     "psi": {
+      "samples": 159,
+      "low": 0.0168816778789078,
+      "high": 0.031050927998347164
+     },
      "junctionReads": {
       "25982478-26021839": 1486,
       "25982478-25997359": 55329,
@@ -799,6 +1064,11 @@
      "isoformReads": 1094,
      "canonicalReads": 43684,
      "isoformSamples": 164,
+     "psi": {
+      "samples": 173,
+      "low": 0.014388489208633094,
+      "high": 0.03231017770597738
+     },
      "junctionReads": {
       "25982478-26021839": 1094,
       "25982478-25997359": 35337,
@@ -813,6 +1083,11 @@
      "isoformReads": 1276,
      "canonicalReads": 33701,
      "isoformSamples": 479,
+     "psi": {
+      "samples": 787,
+      "low": 0,
+      "high": 0.058823529411764705
+     },
      "junctionReads": {
       "25982478-26021839": 1276,
       "25982478-25997359": 9382,
@@ -867,6 +1142,11 @@
      "isoformReads": 2,
      "canonicalReads": 245079,
      "isoformSamples": 2,
+     "psi": {
+      "samples": 730,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 2,
       "78073142-78079578": 245079
@@ -879,6 +1159,11 @@
      "isoformReads": 1,
      "canonicalReads": 190403,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 562,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 190403
@@ -891,6 +1176,11 @@
      "isoformReads": 0,
      "canonicalReads": 161185,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 274,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 161185
@@ -903,6 +1193,11 @@
      "isoformReads": 1,
      "canonicalReads": 128099,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 452,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 128099
@@ -915,6 +1210,11 @@
      "isoformReads": 1,
      "canonicalReads": 77950,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 252,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 77950
@@ -927,6 +1227,11 @@
      "isoformReads": 2,
      "canonicalReads": 195556,
      "isoformSamples": 2,
+     "psi": {
+      "samples": 693,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 2,
       "78073142-78079578": 195556
@@ -939,6 +1244,11 @@
      "isoformReads": 0,
      "canonicalReads": 4461,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 21,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 4461
@@ -951,6 +1261,11 @@
      "isoformReads": 3,
      "canonicalReads": 41292,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 163,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 3,
       "78073142-78079578": 41292
@@ -963,6 +1278,11 @@
      "isoformReads": 1,
      "canonicalReads": 61385,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 201,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 61385
@@ -975,6 +1295,11 @@
      "isoformReads": 0,
      "canonicalReads": 76662,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 273,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 76662
@@ -987,6 +1312,11 @@
      "isoformReads": 1,
      "canonicalReads": 112270,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 250,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 112270
@@ -999,6 +1329,11 @@
      "isoformReads": 0,
      "canonicalReads": 90795,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 285,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 90795
@@ -1011,6 +1346,11 @@
      "isoformReads": 0,
      "canonicalReads": 81726,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 286,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 81726
@@ -1023,6 +1363,11 @@
      "isoformReads": 1,
      "canonicalReads": 86343,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 224,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 86343
@@ -1035,6 +1380,11 @@
      "isoformReads": 0,
      "canonicalReads": 52992,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 220,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 52992
@@ -1047,6 +1397,11 @@
      "isoformReads": 5,
      "canonicalReads": 77763,
      "isoformSamples": 5,
+     "psi": {
+      "samples": 221,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 5,
       "78073142-78079578": 77763
@@ -1059,6 +1414,11 @@
      "isoformReads": 1,
      "canonicalReads": 76277,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 262,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 76277
@@ -1071,6 +1431,11 @@
      "isoformReads": 0,
      "canonicalReads": 62582,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 221,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 62582
@@ -1083,6 +1448,11 @@
      "isoformReads": 1,
      "canonicalReads": 52256,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 171,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 52256
@@ -1095,6 +1465,11 @@
      "isoformReads": 1,
      "canonicalReads": 45978,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 154,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 45978
@@ -1107,6 +1482,11 @@
      "isoformReads": 0,
      "canonicalReads": 163082,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 482,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 163082
@@ -1119,6 +1499,11 @@
      "isoformReads": 1,
      "canonicalReads": 185971,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 520,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 185971
@@ -1131,6 +1516,11 @@
      "isoformReads": 1,
      "canonicalReads": 68092,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 196,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 68092
@@ -1143,6 +1533,11 @@
      "isoformReads": 1,
      "canonicalReads": 132753,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 203,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 132753
@@ -1155,6 +1550,11 @@
      "isoformReads": 0,
      "canonicalReads": 2024,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 9,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 2024
@@ -1167,6 +1567,11 @@
      "isoformReads": 0,
      "canonicalReads": 2481,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 10,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 2481
@@ -1179,6 +1584,11 @@
      "isoformReads": 0,
      "canonicalReads": 94746,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 389,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 94746
@@ -1191,6 +1601,11 @@
      "isoformReads": 0,
      "canonicalReads": 125149,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 433,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 125149
@@ -1203,6 +1618,11 @@
      "isoformReads": 0,
      "canonicalReads": 93540,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 399,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 93540
@@ -1215,6 +1635,11 @@
      "isoformReads": 0,
      "canonicalReads": 154117,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 625,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 154117
@@ -1227,6 +1652,11 @@
      "isoformReads": 0,
      "canonicalReads": 126948,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 553,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 126948
@@ -1239,6 +1669,11 @@
      "isoformReads": 0,
      "canonicalReads": 2503,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 9,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 2503
@@ -1251,6 +1686,11 @@
      "isoformReads": 1,
      "canonicalReads": 134970,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 450,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 134970
@@ -1263,6 +1703,11 @@
      "isoformReads": 1,
      "canonicalReads": 155374,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 492,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 155374
@@ -1275,6 +1720,11 @@
      "isoformReads": 1,
      "canonicalReads": 26487,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 94,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 26487
@@ -1287,6 +1737,11 @@
      "isoformReads": 0,
      "canonicalReads": 1446,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 4,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 1446
@@ -1299,6 +1754,11 @@
      "isoformReads": 1,
      "canonicalReads": 83236,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 251,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 83236
@@ -1311,6 +1771,11 @@
      "isoformReads": 2,
      "canonicalReads": 164017,
      "isoformSamples": 2,
+     "psi": {
+      "samples": 655,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 2,
       "78073142-78079578": 164017
@@ -1323,6 +1788,11 @@
      "isoformReads": 0,
      "canonicalReads": 54797,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 178,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 54797
@@ -1335,6 +1805,11 @@
      "isoformReads": 3,
      "canonicalReads": 386011,
      "isoformSamples": 3,
+     "psi": {
+      "samples": 881,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 3,
       "78073142-78079578": 386011
@@ -1347,6 +1822,11 @@
      "isoformReads": 5,
      "canonicalReads": 157842,
      "isoformSamples": 3,
+     "psi": {
+      "samples": 659,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 5,
       "78073142-78079578": 157842
@@ -1359,6 +1839,11 @@
      "isoformReads": 0,
      "canonicalReads": 40691,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 195,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 40691
@@ -1371,6 +1856,11 @@
      "isoformReads": 0,
      "canonicalReads": 59381,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 360,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 59381
@@ -1383,6 +1873,11 @@
      "isoformReads": 0,
      "canonicalReads": 95601,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 301,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 95601
@@ -1395,6 +1890,11 @@
      "isoformReads": 1,
      "canonicalReads": 52694,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 263,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 52694
@@ -1407,6 +1907,11 @@
      "isoformReads": 0,
      "canonicalReads": 166521,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 639,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 166521
@@ -1419,6 +1924,11 @@
      "isoformReads": 2,
      "canonicalReads": 212591,
      "isoformSamples": 2,
+     "psi": {
+      "samples": 781,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 2,
       "78073142-78079578": 212591
@@ -1431,6 +1941,11 @@
      "isoformReads": 0,
      "canonicalReads": 52065,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 193,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 52065
@@ -1443,6 +1958,11 @@
      "isoformReads": 1,
      "canonicalReads": 54328,
      "isoformSamples": 1,
+     "psi": {
+      "samples": 255,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 1,
       "78073142-78079578": 54328
@@ -1455,6 +1975,11 @@
      "isoformReads": 2,
      "canonicalReads": 88065,
      "isoformSamples": 2,
+     "psi": {
+      "samples": 384,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 2,
       "78073142-78079578": 88065
@@ -1467,6 +1992,11 @@
      "isoformReads": 2,
      "canonicalReads": 121527,
      "isoformSamples": 2,
+     "psi": {
+      "samples": 410,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 2,
       "78073142-78079578": 121527
@@ -1479,6 +2009,11 @@
      "isoformReads": 0,
      "canonicalReads": 339250,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 706,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 339250
@@ -1491,6 +2026,11 @@
      "isoformReads": 0,
      "canonicalReads": 41064,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 159,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 41064
@@ -1503,6 +2043,11 @@
      "isoformReads": 0,
      "canonicalReads": 37788,
      "isoformSamples": 0,
+     "psi": {
+      "samples": 173,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 0,
       "78073142-78079578": 37788
@@ -1515,6 +2060,11 @@
      "isoformReads": 3,
      "canonicalReads": 100248,
      "isoformSamples": 2,
+     "psi": {
+      "samples": 838,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "78073073-78079578": 3,
       "78073142-78079578": 100248
@@ -1571,6 +2121,11 @@
      "isoformReads": 3027,
      "canonicalReads": 21532,
      "isoformSamples": 679,
+     "psi": {
+      "samples": 712,
+      "low": 0.07142857142857142,
+      "high": 0.17391304347826086
+     },
      "junctionReads": {
       "97452504-97453617": 3027,
       "97452504-97452894": 21532,
@@ -1584,6 +2139,11 @@
      "isoformReads": 2471,
      "canonicalReads": 19841,
      "isoformSamples": 526,
+     "psi": {
+      "samples": 558,
+      "low": 0.0625,
+      "high": 0.14687948350071736
+     },
      "junctionReads": {
       "97452504-97453617": 2471,
       "97452504-97452894": 19841,
@@ -1597,6 +2157,11 @@
      "isoformReads": 787,
      "canonicalReads": 9002,
      "isoformSamples": 241,
+     "psi": {
+      "samples": 270,
+      "low": 0.038461538461538464,
+      "high": 0.11510989010989012
+     },
      "junctionReads": {
       "97452504-97453617": 787,
       "97452504-97452894": 9002,
@@ -1610,6 +2175,11 @@
      "isoformReads": 1867,
      "canonicalReads": 13551,
      "isoformSamples": 436,
+     "psi": {
+      "samples": 448,
+      "low": 0.07407407407407407,
+      "high": 0.16666666666666666
+     },
      "junctionReads": {
       "97452504-97453617": 1867,
       "97452504-97452894": 13551,
@@ -1623,6 +2193,11 @@
      "isoformReads": 1184,
      "canonicalReads": 8691,
      "isoformSamples": 236,
+     "psi": {
+      "samples": 250,
+      "low": 0.07142857142857142,
+      "high": 0.16666666666666666
+     },
      "junctionReads": {
       "97452504-97453617": 1184,
       "97452504-97452894": 8691,
@@ -1636,6 +2211,11 @@
      "isoformReads": 2278,
      "canonicalReads": 16068,
      "isoformSamples": 628,
+     "psi": {
+      "samples": 666,
+      "low": 0.07142857142857142,
+      "high": 0.17391304347826086
+     },
      "junctionReads": {
       "97452504-97453617": 2278,
       "97452504-97452894": 16068,
@@ -1649,6 +2229,11 @@
      "isoformReads": 90,
      "canonicalReads": 807,
      "isoformSamples": 20,
+     "psi": {
+      "samples": 21,
+      "low": 0.07142857142857142,
+      "high": 0.13846153846153847
+     },
      "junctionReads": {
       "97452504-97453617": 90,
       "97452504-97452894": 807,
@@ -1662,6 +2247,11 @@
      "isoformReads": 1057,
      "canonicalReads": 2844,
      "isoformSamples": 154,
+     "psi": {
+      "samples": 148,
+      "low": 0.2,
+      "high": 0.3333333333333333
+     },
      "junctionReads": {
       "97452504-97453617": 1057,
       "97452504-97452894": 2844,
@@ -1675,6 +2265,11 @@
      "isoformReads": 1698,
      "canonicalReads": 4517,
      "isoformSamples": 196,
+     "psi": {
+      "samples": 193,
+      "low": 0.18604651162790697,
+      "high": 0.3404255319148936
+     },
      "junctionReads": {
       "97452504-97453617": 1698,
       "97452504-97452894": 4517,
@@ -1688,6 +2283,11 @@
      "isoformReads": 2146,
      "canonicalReads": 7039,
      "isoformSamples": 267,
+     "psi": {
+      "samples": 261,
+      "low": 0.16666666666666666,
+      "high": 0.2857142857142857
+     },
      "junctionReads": {
       "97452504-97453617": 2146,
       "97452504-97452894": 7039,
@@ -1701,6 +2301,11 @@
      "isoformReads": 2078,
      "canonicalReads": 6112,
      "isoformSamples": 245,
+     "psi": {
+      "samples": 240,
+      "low": 0.17097701149425287,
+      "high": 0.3142857142857143
+     },
      "junctionReads": {
       "97452504-97453617": 2078,
       "97452504-97452894": 6112,
@@ -1714,6 +2319,11 @@
      "isoformReads": 2200,
      "canonicalReads": 6896,
      "isoformSamples": 282,
+     "psi": {
+      "samples": 278,
+      "low": 0.17391304347826086,
+      "high": 0.3096816976127321
+     },
      "junctionReads": {
       "97452504-97453617": 2200,
       "97452504-97452894": 6896,
@@ -1727,6 +2337,11 @@
      "isoformReads": 3113,
      "canonicalReads": 8055,
      "isoformSamples": 275,
+     "psi": {
+      "samples": 276,
+      "low": 0.20833333333333334,
+      "high": 0.3333333333333333
+     },
      "junctionReads": {
       "97452504-97453617": 3113,
       "97452504-97452894": 8055,
@@ -1740,6 +2355,11 @@
      "isoformReads": 2517,
      "canonicalReads": 6334,
      "isoformSamples": 215,
+     "psi": {
+      "samples": 216,
+      "low": 0.2222222222222222,
+      "high": 0.35294117647058826
+     },
      "junctionReads": {
       "97452504-97453617": 2517,
       "97452504-97452894": 6334,
@@ -1753,6 +2373,11 @@
      "isoformReads": 1156,
      "canonicalReads": 3634,
      "isoformSamples": 205,
+     "psi": {
+      "samples": 193,
+      "low": 0.16923076923076924,
+      "high": 0.3125
+     },
      "junctionReads": {
       "97452504-97453617": 1156,
       "97452504-97452894": 3634,
@@ -1766,6 +2391,11 @@
      "isoformReads": 935,
      "canonicalReads": 4098,
      "isoformSamples": 209,
+     "psi": {
+      "samples": 203,
+      "low": 0.1111111111111111,
+      "high": 0.23669467787114845
+     },
      "junctionReads": {
       "97452504-97453617": 935,
       "97452504-97452894": 4098,
@@ -1779,6 +2409,11 @@
      "isoformReads": 2472,
      "canonicalReads": 6561,
      "isoformSamples": 254,
+     "psi": {
+      "samples": 251,
+      "low": 0.18571428571428572,
+      "high": 0.3418831168831169
+     },
      "junctionReads": {
       "97452504-97453617": 2472,
       "97452504-97452894": 6561,
@@ -1792,6 +2427,11 @@
      "isoformReads": 1470,
      "canonicalReads": 5019,
      "isoformSamples": 208,
+     "psi": {
+      "samples": 204,
+      "low": 0.14285714285714285,
+      "high": 0.27961482558139533
+     },
      "junctionReads": {
       "97452504-97453617": 1470,
       "97452504-97452894": 5019,
@@ -1805,6 +2445,11 @@
      "isoformReads": 403,
      "canonicalReads": 2400,
      "isoformSamples": 140,
+     "psi": {
+      "samples": 134,
+      "low": 0.07142857142857142,
+      "high": 0.2
+     },
      "junctionReads": {
       "97452504-97453617": 403,
       "97452504-97452894": 2400,
@@ -1818,6 +2463,11 @@
      "isoformReads": 547,
      "canonicalReads": 2678,
      "isoformSamples": 137,
+     "psi": {
+      "samples": 136,
+      "low": 0.08700980392156862,
+      "high": 0.23076923076923078
+     },
      "junctionReads": {
       "97452504-97453617": 547,
       "97452504-97452894": 2678,
@@ -1831,6 +2481,11 @@
      "isoformReads": 2384,
      "canonicalReads": 15991,
      "isoformSamples": 453,
+     "psi": {
+      "samples": 477,
+      "low": 0.07692307692307693,
+      "high": 0.17391304347826086
+     },
      "junctionReads": {
       "97452504-97453617": 2384,
       "97452504-97452894": 15991,
@@ -1844,6 +2499,11 @@
      "isoformReads": 4552,
      "canonicalReads": 56138,
      "isoformSamples": 495,
+     "psi": {
+      "samples": 520,
+      "low": 0.048111658456486045,
+      "high": 0.09697592629284724
+     },
      "junctionReads": {
       "97452504-97453617": 4552,
       "97452504-97452894": 56138,
@@ -1857,6 +2517,11 @@
      "isoformReads": 1834,
      "canonicalReads": 12720,
      "isoformSamples": 196,
+     "psi": {
+      "samples": 196,
+      "low": 0.09210526315789473,
+      "high": 0.16666666666666666
+     },
      "junctionReads": {
       "97452504-97453617": 1834,
       "97452504-97452894": 12720,
@@ -1870,6 +2535,11 @@
      "isoformReads": 901,
      "canonicalReads": 6771,
      "isoformSamples": 193,
+     "psi": {
+      "samples": 197,
+      "low": 0.08333333333333333,
+      "high": 0.15151515151515152
+     },
      "junctionReads": {
       "97452504-97453617": 901,
       "97452504-97452894": 6771,
@@ -1883,6 +2553,11 @@
      "isoformReads": 24,
      "canonicalReads": 265,
      "isoformSamples": 9,
+     "psi": {
+      "samples": 9,
+      "low": 0.05,
+      "high": 0.1111111111111111
+     },
      "junctionReads": {
       "97452504-97453617": 24,
       "97452504-97452894": 265,
@@ -1896,6 +2571,11 @@
      "isoformReads": 41,
      "canonicalReads": 365,
      "isoformSamples": 9,
+     "psi": {
+      "samples": 10,
+      "low": 0.04551282051282052,
+      "high": 0.14935064935064934
+     },
      "junctionReads": {
       "97452504-97453617": 41,
       "97452504-97452894": 365,
@@ -1909,6 +2589,11 @@
      "isoformReads": 1904,
      "canonicalReads": 11480,
      "isoformSamples": 373,
+     "psi": {
+      "samples": 384,
+      "low": 0.0904040404040404,
+      "high": 0.19461382113821138
+     },
      "junctionReads": {
       "97452504-97453617": 1904,
       "97452504-97452894": 11480,
@@ -1922,6 +2607,11 @@
      "isoformReads": 1958,
      "canonicalReads": 17307,
      "isoformSamples": 411,
+     "psi": {
+      "samples": 433,
+      "low": 0.061224489795918366,
+      "high": 0.1388888888888889
+     },
      "junctionReads": {
       "97452504-97453617": 1958,
       "97452504-97452894": 17307,
@@ -1935,6 +2625,11 @@
      "isoformReads": 1763,
      "canonicalReads": 12187,
      "isoformSamples": 376,
+     "psi": {
+      "samples": 397,
+      "low": 0.07317073170731707,
+      "high": 0.1702127659574468
+     },
      "junctionReads": {
       "97452504-97453617": 1763,
       "97452504-97452894": 12187,
@@ -1948,6 +2643,11 @@
      "isoformReads": 1793,
      "canonicalReads": 25834,
      "isoformSamples": 550,
+     "psi": {
+      "samples": 625,
+      "low": 0.029411764705882353,
+      "high": 0.09090909090909091
+     },
      "junctionReads": {
       "97452504-97453617": 1793,
       "97452504-97452894": 25834,
@@ -1961,6 +2661,11 @@
      "isoformReads": 2110,
      "canonicalReads": 18160,
      "isoformSamples": 517,
+     "psi": {
+      "samples": 546,
+      "low": 0.061585944919278254,
+      "high": 0.14285714285714285
+     },
      "junctionReads": {
       "97452504-97453617": 2110,
       "97452504-97452894": 18160,
@@ -1974,6 +2679,11 @@
      "isoformReads": 22,
      "canonicalReads": 270,
      "isoformSamples": 8,
+     "psi": {
+      "samples": 9,
+      "low": 0.022727272727272728,
+      "high": 0.09615384615384616
+     },
      "junctionReads": {
       "97452504-97453617": 22,
       "97452504-97452894": 270,
@@ -1987,6 +2697,11 @@
      "isoformReads": 3839,
      "canonicalReads": 12757,
      "isoformSamples": 442,
+     "psi": {
+      "samples": 447,
+      "low": 0.16666666666666666,
+      "high": 0.3011627906976744
+     },
      "junctionReads": {
       "97452504-97453617": 3839,
       "97452504-97452894": 12757,
@@ -2000,6 +2715,11 @@
      "isoformReads": 5484,
      "canonicalReads": 11964,
      "isoformSamples": 457,
+     "psi": {
+      "samples": 425,
+      "low": 0.23529411764705882,
+      "high": 0.41379310344827586
+     },
      "junctionReads": {
       "97452504-97453617": 5484,
       "97452504-97452894": 11964,
@@ -2013,6 +2733,11 @@
      "isoformReads": 420,
      "canonicalReads": 3929,
      "isoformSamples": 86,
+     "psi": {
+      "samples": 93,
+      "low": 0.06666666666666667,
+      "high": 0.12
+     },
      "junctionReads": {
       "97452504-97453617": 420,
       "97452504-97452894": 3929,
@@ -2026,6 +2751,11 @@
      "isoformReads": 25,
      "canonicalReads": 191,
      "isoformSamples": 4,
+     "psi": {
+      "samples": 4,
+      "low": 0.07294721407624634,
+      "high": 0.14795918367346939
+     },
      "junctionReads": {
       "97452504-97453617": 25,
       "97452504-97452894": 191,
@@ -2039,6 +2769,11 @@
      "isoformReads": 969,
      "canonicalReads": 7669,
      "isoformSamples": 241,
+     "psi": {
+      "samples": 246,
+      "low": 0.058823529411764705,
+      "high": 0.16342494714587738
+     },
      "junctionReads": {
       "97452504-97453617": 969,
       "97452504-97452894": 7669,
@@ -2052,6 +2787,11 @@
      "isoformReads": 3402,
      "canonicalReads": 35858,
      "isoformSamples": 611,
+     "psi": {
+      "samples": 641,
+      "low": 0.05555555555555555,
+      "high": 0.11666666666666667
+     },
      "junctionReads": {
       "97452504-97453617": 3402,
       "97452504-97452894": 35858,
@@ -2065,6 +2805,11 @@
      "isoformReads": 1001,
      "canonicalReads": 9706,
      "isoformSamples": 174,
+     "psi": {
+      "samples": 178,
+      "low": 0.05645806658130602,
+      "high": 0.12584459459459457
+     },
      "junctionReads": {
       "97452504-97453617": 1001,
       "97452504-97452894": 9706,
@@ -2078,6 +2823,11 @@
      "isoformReads": 18682,
      "canonicalReads": 19933,
      "isoformSamples": 881,
+     "psi": {
+      "samples": 869,
+      "low": 0.40540540540540543,
+      "high": 0.5591397849462365
+     },
      "junctionReads": {
       "97452504-97453617": 18682,
       "97452504-97452894": 19933,
@@ -2091,6 +2841,11 @@
      "isoformReads": 2697,
      "canonicalReads": 18255,
      "isoformSamples": 619,
+     "psi": {
+      "samples": 644,
+      "low": 0.07407407407407407,
+      "high": 0.1793831168831169
+     },
      "junctionReads": {
       "97452504-97453617": 2697,
       "97452504-97452894": 18255,
@@ -2104,6 +2859,11 @@
      "isoformReads": 772,
      "canonicalReads": 7020,
      "isoformSamples": 189,
+     "psi": {
+      "samples": 195,
+      "low": 0.05634920634920634,
+      "high": 0.13574938574938575
+     },
      "junctionReads": {
       "97452504-97453617": 772,
       "97452504-97452894": 7020,
@@ -2117,6 +2877,11 @@
      "isoformReads": 1459,
      "canonicalReads": 10936,
      "isoformSamples": 342,
+     "psi": {
+      "samples": 354,
+      "low": 0.07142857142857142,
+      "high": 0.16666666666666666
+     },
      "junctionReads": {
       "97452504-97453617": 1459,
       "97452504-97452894": 10936,
@@ -2130,6 +2895,11 @@
      "isoformReads": 1703,
      "canonicalReads": 10467,
      "isoformSamples": 296,
+     "psi": {
+      "samples": 300,
+      "low": 0.08556231003039513,
+      "high": 0.1880387931034483
+     },
      "junctionReads": {
       "97452504-97453617": 1703,
       "97452504-97452894": 10467,
@@ -2143,6 +2913,11 @@
      "isoformReads": 1352,
      "canonicalReads": 9604,
      "isoformSamples": 253,
+     "psi": {
+      "samples": 263,
+      "low": 0.06666666666666667,
+      "high": 0.17647058823529413
+     },
      "junctionReads": {
       "97452504-97453617": 1352,
       "97452504-97452894": 9604,
@@ -2156,6 +2931,11 @@
      "isoformReads": 1616,
      "canonicalReads": 17188,
      "isoformSamples": 552,
+     "psi": {
+      "samples": 624,
+      "low": 0.041666666666666664,
+      "high": 0.125
+     },
      "junctionReads": {
       "97452504-97453617": 1616,
       "97452504-97452894": 17188,
@@ -2169,6 +2949,11 @@
      "isoformReads": 2263,
      "canonicalReads": 21645,
      "isoformSamples": 671,
+     "psi": {
+      "samples": 746,
+      "low": 0.045454545454545456,
+      "high": 0.13333333333333333
+     },
      "junctionReads": {
       "97452504-97453617": 2263,
       "97452504-97452894": 21645,
@@ -2182,6 +2967,11 @@
      "isoformReads": 725,
      "canonicalReads": 6559,
      "isoformSamples": 179,
+     "psi": {
+      "samples": 193,
+      "low": 0.05714285714285714,
+      "high": 0.13636363636363635
+     },
      "junctionReads": {
       "97452504-97453617": 725,
       "97452504-97452894": 6559,
@@ -2195,6 +2985,11 @@
      "isoformReads": 717,
      "canonicalReads": 7485,
      "isoformSamples": 228,
+     "psi": {
+      "samples": 254,
+      "low": 0.04397233201581027,
+      "high": 0.12195121951219512
+     },
      "junctionReads": {
       "97452504-97453617": 717,
       "97452504-97452894": 7485,
@@ -2208,6 +3003,11 @@
      "isoformReads": 3030,
      "canonicalReads": 14969,
      "isoformSamples": 381,
+     "psi": {
+      "samples": 382,
+      "low": 0.1111111111111111,
+      "high": 0.21573359073359075
+     },
      "junctionReads": {
       "97452504-97453617": 3030,
       "97452504-97452894": 14969,
@@ -2221,6 +3021,11 @@
      "isoformReads": 4600,
      "canonicalReads": 17838,
      "isoformSamples": 410,
+     "psi": {
+      "samples": 409,
+      "low": 0.16,
+      "high": 0.24444444444444444
+     },
      "junctionReads": {
       "97452504-97453617": 4600,
       "97452504-97452894": 17838,
@@ -2234,6 +3039,11 @@
      "isoformReads": 3383,
      "canonicalReads": 26177,
      "isoformSamples": 681,
+     "psi": {
+      "samples": 698,
+      "low": 0.06896551724137931,
+      "high": 0.1560763888888889
+     },
      "junctionReads": {
       "97452504-97453617": 3383,
       "97452504-97452894": 26177,
@@ -2247,6 +3057,11 @@
      "isoformReads": 736,
      "canonicalReads": 5933,
      "isoformSamples": 153,
+     "psi": {
+      "samples": 159,
+      "low": 0.07124735729386891,
+      "high": 0.15504807692307693
+     },
      "junctionReads": {
       "97452504-97453617": 736,
       "97452504-97452894": 5933,
@@ -2260,6 +3075,11 @@
      "isoformReads": 509,
      "canonicalReads": 5937,
      "isoformSamples": 157,
+     "psi": {
+      "samples": 173,
+      "low": 0.0392156862745098,
+      "high": 0.1111111111111111
+     },
      "junctionReads": {
       "97452504-97453617": 509,
       "97452504-97452894": 5937,
@@ -2273,6 +3093,11 @@
      "isoformReads": 1269,
      "canonicalReads": 12016,
      "isoformSamples": 548,
+     "psi": {
+      "samples": 546,
+      "low": 0.028781512605042015,
+      "high": 0.13848039215686275
+     },
      "junctionReads": {
       "97452504-97453617": 1269,
       "97452504-97452894": 12016,
@@ -2326,6 +3151,11 @@
      "isoformReads": 13,
      "canonicalReads": 279,
      "isoformSamples": 12,
+     "psi": {
+      "samples": 3,
+      "low": 0,
+      "high": 0.045454545454545456
+     },
      "junctionReads": {
       "76618643-76623296": 13,
       "76618643-76623166": 279
@@ -2338,6 +3168,11 @@
      "isoformReads": 6,
      "canonicalReads": 151,
      "isoformSamples": 3,
+     "psi": {
+      "samples": 1,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "76618643-76623296": 6,
       "76618643-76623166": 151
@@ -2350,6 +3185,7 @@
      "isoformReads": 2,
      "canonicalReads": 73,
      "isoformSamples": 2,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 2,
       "76618643-76623166": 73
@@ -2362,6 +3198,11 @@
      "isoformReads": 27,
      "canonicalReads": 840,
      "isoformSamples": 20,
+     "psi": {
+      "samples": 12,
+      "low": 0,
+      "high": 0.060714285714285714
+     },
      "junctionReads": {
       "76618643-76623296": 27,
       "76618643-76623166": 840
@@ -2374,6 +3215,7 @@
      "isoformReads": 10,
      "canonicalReads": 260,
      "isoformSamples": 8,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 10,
       "76618643-76623166": 260
@@ -2386,6 +3228,11 @@
      "isoformReads": 21,
      "canonicalReads": 434,
      "isoformSamples": 15,
+     "psi": {
+      "samples": 2,
+      "low": 0.0125,
+      "high": 0.037500000000000006
+     },
      "junctionReads": {
       "76618643-76623296": 21,
       "76618643-76623166": 434
@@ -2398,6 +3245,7 @@
      "isoformReads": 0,
      "canonicalReads": 14,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 14
@@ -2410,6 +3258,7 @@
      "isoformReads": 0,
      "canonicalReads": 4,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 4
@@ -2422,6 +3271,7 @@
      "isoformReads": 0,
      "canonicalReads": 20,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 20
@@ -2434,6 +3284,7 @@
      "isoformReads": 1,
      "canonicalReads": 34,
      "isoformSamples": 1,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 1,
       "76618643-76623166": 34
@@ -2446,6 +3297,7 @@
      "isoformReads": 0,
      "canonicalReads": 1,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 1
@@ -2458,6 +3310,7 @@
      "isoformReads": 0,
      "canonicalReads": 1,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 1
@@ -2470,6 +3323,7 @@
      "isoformReads": 0,
      "canonicalReads": 23,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 23
@@ -2482,6 +3336,7 @@
      "isoformReads": 0,
      "canonicalReads": 25,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 25
@@ -2494,6 +3349,7 @@
      "isoformReads": 0,
      "canonicalReads": 7,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 7
@@ -2506,6 +3362,11 @@
      "isoformReads": 14,
      "canonicalReads": 214,
      "isoformSamples": 10,
+     "psi": {
+      "samples": 1,
+      "low": 0.16666666666666666,
+      "high": 0.16666666666666666
+     },
      "junctionReads": {
       "76618643-76623296": 14,
       "76618643-76623166": 214
@@ -2518,6 +3379,11 @@
      "isoformReads": 5,
      "canonicalReads": 112,
      "isoformSamples": 4,
+     "psi": {
+      "samples": 1,
+      "low": 0.07692307692307693,
+      "high": 0.07692307692307693
+     },
      "junctionReads": {
       "76618643-76623296": 5,
       "76618643-76623166": 112
@@ -2530,6 +3396,7 @@
      "isoformReads": 2,
      "canonicalReads": 20,
      "isoformSamples": 1,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 2,
       "76618643-76623166": 20
@@ -2542,6 +3409,7 @@
      "isoformReads": 0,
      "canonicalReads": 12,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 12
@@ -2554,6 +3422,11 @@
      "isoformReads": 3,
      "canonicalReads": 231,
      "isoformSamples": 3,
+     "psi": {
+      "samples": 6,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "76618643-76623296": 3,
       "76618643-76623166": 231
@@ -2566,6 +3439,11 @@
      "isoformReads": 56,
      "canonicalReads": 1191,
      "isoformSamples": 40,
+     "psi": {
+      "samples": 24,
+      "low": 0,
+      "high": 0.09090909090909091
+     },
      "junctionReads": {
       "76618643-76623296": 56,
       "76618643-76623166": 1191
@@ -2578,6 +3456,11 @@
      "isoformReads": 52,
      "canonicalReads": 1867,
      "isoformSamples": 44,
+     "psi": {
+      "samples": 53,
+      "low": 0,
+      "high": 0.03333333333333333
+     },
      "junctionReads": {
       "76618643-76623296": 52,
       "76618643-76623166": 1867
@@ -2590,6 +3473,7 @@
      "isoformReads": 0,
      "canonicalReads": 8,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 8
@@ -2602,6 +3486,7 @@
      "isoformReads": 4,
      "canonicalReads": 146,
      "isoformSamples": 4,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 4,
       "76618643-76623166": 146
@@ -2614,6 +3499,7 @@
      "isoformReads": 0,
      "canonicalReads": 11,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 11
@@ -2626,6 +3512,7 @@
      "isoformReads": 0,
      "canonicalReads": 11,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 11
@@ -2638,6 +3525,11 @@
      "isoformReads": 80,
      "canonicalReads": 1552,
      "isoformSamples": 64,
+     "psi": {
+      "samples": 41,
+      "low": 0,
+      "high": 0.1
+     },
      "junctionReads": {
       "76618643-76623296": 80,
       "76618643-76623166": 1552
@@ -2650,6 +3542,11 @@
      "isoformReads": 53,
      "canonicalReads": 1053,
      "isoformSamples": 45,
+     "psi": {
+      "samples": 14,
+      "low": 0,
+      "high": 0.08901515151515152
+     },
      "junctionReads": {
       "76618643-76623296": 53,
       "76618643-76623166": 1053
@@ -2662,6 +3559,11 @@
      "isoformReads": 77,
      "canonicalReads": 1498,
      "isoformSamples": 60,
+     "psi": {
+      "samples": 28,
+      "low": 0,
+      "high": 0.1
+     },
      "junctionReads": {
       "76618643-76623296": 77,
       "76618643-76623166": 1498
@@ -2674,6 +3576,11 @@
      "isoformReads": 16,
      "canonicalReads": 392,
      "isoformSamples": 12,
+     "psi": {
+      "samples": 2,
+      "low": 0.045454545454545456,
+      "high": 0.13636363636363635
+     },
      "junctionReads": {
       "76618643-76623296": 16,
       "76618643-76623166": 392
@@ -2686,6 +3593,11 @@
      "isoformReads": 109,
      "canonicalReads": 2296,
      "isoformSamples": 88,
+     "psi": {
+      "samples": 40,
+      "low": 0,
+      "high": 0.0625
+     },
      "junctionReads": {
       "76618643-76623296": 109,
       "76618643-76623166": 2296
@@ -2698,6 +3610,7 @@
      "isoformReads": 0,
      "canonicalReads": 4,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 4
@@ -2710,6 +3623,7 @@
      "isoformReads": 7,
      "canonicalReads": 203,
      "isoformSamples": 7,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 7,
       "76618643-76623166": 203
@@ -2722,6 +3636,11 @@
      "isoformReads": 3,
      "canonicalReads": 265,
      "isoformSamples": 3,
+     "psi": {
+      "samples": 2,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "76618643-76623296": 3,
       "76618643-76623166": 265
@@ -2734,6 +3653,7 @@
      "isoformReads": 1,
      "canonicalReads": 20,
      "isoformSamples": 1,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 1,
       "76618643-76623166": 20
@@ -2746,6 +3666,7 @@
      "isoformReads": 0,
      "canonicalReads": 0,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 0
@@ -2758,6 +3679,7 @@
      "isoformReads": 3,
      "canonicalReads": 115,
      "isoformSamples": 3,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 3,
       "76618643-76623166": 115
@@ -2770,6 +3692,11 @@
      "isoformReads": 10,
      "canonicalReads": 421,
      "isoformSamples": 8,
+     "psi": {
+      "samples": 2,
+      "low": 0.022727272727272728,
+      "high": 0.06818181818181818
+     },
      "junctionReads": {
       "76618643-76623296": 10,
       "76618643-76623166": 421
@@ -2782,6 +3709,11 @@
      "isoformReads": 49,
      "canonicalReads": 909,
      "isoformSamples": 36,
+     "psi": {
+      "samples": 30,
+      "low": 0,
+      "high": 0.07554945054945056
+     },
      "junctionReads": {
       "76618643-76623296": 49,
       "76618643-76623166": 909
@@ -2794,6 +3726,7 @@
      "isoformReads": 0,
      "canonicalReads": 41,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 41
@@ -2806,6 +3739,11 @@
      "isoformReads": 27,
      "canonicalReads": 426,
      "isoformSamples": 24,
+     "psi": {
+      "samples": 2,
+      "low": 0.022727272727272728,
+      "high": 0.06818181818181818
+     },
      "junctionReads": {
       "76618643-76623296": 27,
       "76618643-76623166": 426
@@ -2818,6 +3756,7 @@
      "isoformReads": 1,
      "canonicalReads": 13,
      "isoformSamples": 1,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 1,
       "76618643-76623166": 13
@@ -2830,6 +3769,11 @@
      "isoformReads": 11,
      "canonicalReads": 214,
      "isoformSamples": 10,
+     "psi": {
+      "samples": 1,
+      "low": 0.07692307692307693,
+      "high": 0.07692307692307693
+     },
      "junctionReads": {
       "76618643-76623296": 11,
       "76618643-76623166": 214
@@ -2842,6 +3786,11 @@
      "isoformReads": 4,
      "canonicalReads": 132,
      "isoformSamples": 4,
+     "psi": {
+      "samples": 2,
+      "low": 0,
+      "high": 0
+     },
      "junctionReads": {
       "76618643-76623296": 4,
       "76618643-76623166": 132
@@ -2854,6 +3803,7 @@
      "isoformReads": 2,
      "canonicalReads": 100,
      "isoformSamples": 2,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 2,
       "76618643-76623166": 100
@@ -2866,6 +3816,11 @@
      "isoformReads": 74,
      "canonicalReads": 1600,
      "isoformSamples": 63,
+     "psi": {
+      "samples": 25,
+      "low": 0,
+      "high": 0.1
+     },
      "junctionReads": {
       "76618643-76623296": 74,
       "76618643-76623166": 1600
@@ -2878,6 +3833,11 @@
      "isoformReads": 82,
      "canonicalReads": 1615,
      "isoformSamples": 63,
+     "psi": {
+      "samples": 15,
+      "low": 0,
+      "high": 0.09166666666666667
+     },
      "junctionReads": {
       "76618643-76623296": 82,
       "76618643-76623166": 1615
@@ -2890,6 +3850,11 @@
      "isoformReads": 15,
      "canonicalReads": 359,
      "isoformSamples": 11,
+     "psi": {
+      "samples": 4,
+      "low": 0,
+      "high": 0.020833333333333332
+     },
      "junctionReads": {
       "76618643-76623296": 15,
       "76618643-76623166": 359
@@ -2902,6 +3867,7 @@
      "isoformReads": 0,
      "canonicalReads": 18,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 18
@@ -2914,6 +3880,11 @@
      "isoformReads": 30,
      "canonicalReads": 520,
      "isoformSamples": 23,
+     "psi": {
+      "samples": 3,
+      "low": 0.025,
+      "high": 0.22500000000000003
+     },
      "junctionReads": {
       "76618643-76623296": 30,
       "76618643-76623166": 520
@@ -2926,6 +3897,7 @@
      "isoformReads": 2,
      "canonicalReads": 16,
      "isoformSamples": 2,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 2,
       "76618643-76623166": 16
@@ -2938,6 +3910,7 @@
      "isoformReads": 3,
      "canonicalReads": 242,
      "isoformSamples": 3,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 3,
       "76618643-76623166": 242
@@ -2950,6 +3923,11 @@
      "isoformReads": 10,
      "canonicalReads": 222,
      "isoformSamples": 10,
+     "psi": {
+      "samples": 2,
+      "low": 0.025,
+      "high": 0.07500000000000001
+     },
      "junctionReads": {
       "76618643-76623296": 10,
       "76618643-76623166": 222
@@ -2962,6 +3940,7 @@
      "isoformReads": 0,
      "canonicalReads": 54,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 54
@@ -2974,6 +3953,7 @@
      "isoformReads": 0,
      "canonicalReads": 33,
      "isoformSamples": 0,
+     "psi": null,
      "junctionReads": {
       "76618643-76623296": 0,
       "76618643-76623166": 33
@@ -3043,6 +4023,11 @@
      "isoformReads": 52195,
      "canonicalReads": 272943,
      "isoformSamples": 731,
+     "psi": {
+      "samples": 731,
+      "low": 0.11873494078846186,
+      "high": 0.19471355379599442
+     },
      "junctionReads": {
       "72200656-72203021": 52195,
       "72203189-72206727": 73131,
@@ -3059,6 +4044,11 @@
      "isoformReads": 26095,
      "canonicalReads": 188487,
      "isoformSamples": 562,
+     "psi": {
+      "samples": 562,
+      "low": 0.09153443246110325,
+      "high": 0.1516189345337256
+     },
      "junctionReads": {
       "72200656-72203021": 26095,
       "72203189-72206727": 35958,
@@ -3075,6 +4065,11 @@
      "isoformReads": 10996,
      "canonicalReads": 336309,
      "isoformSamples": 274,
+     "psi": {
+      "samples": 274,
+      "low": 0.019638385594612423,
+      "high": 0.03766190337876464
+     },
      "junctionReads": {
       "72200656-72203021": 10996,
       "72203189-72206727": 14843,
@@ -3091,6 +4086,11 @@
      "isoformReads": 134042,
      "canonicalReads": 305766,
      "isoformSamples": 452,
+     "psi": {
+      "samples": 452,
+      "low": 0.2665958841637214,
+      "high": 0.3508463904293706
+     },
      "junctionReads": {
       "72200656-72203021": 134042,
       "72203189-72206727": 177283,
@@ -3107,6 +4107,11 @@
      "isoformReads": 46835,
      "canonicalReads": 131986,
      "isoformSamples": 253,
+     "psi": {
+      "samples": 253,
+      "low": 0.2113289760348584,
+      "high": 0.30353430353430355
+     },
      "junctionReads": {
       "72200656-72203021": 46835,
       "72203189-72206727": 61143,
@@ -3123,6 +4128,11 @@
      "isoformReads": 198366,
      "canonicalReads": 347962,
      "isoformSamples": 693,
+     "psi": {
+      "samples": 693,
+      "low": 0.32371794871794873,
+      "high": 0.4034334763948498
+     },
      "junctionReads": {
       "72200656-72203021": 198366,
       "72203189-72206727": 264381,
@@ -3139,6 +4149,11 @@
      "isoformReads": 2871,
      "canonicalReads": 11705,
      "isoformSamples": 21,
+     "psi": {
+      "samples": 21,
+      "low": 0.09949238578680203,
+      "high": 0.34475374732334046
+     },
      "junctionReads": {
       "72200656-72203021": 2871,
       "72203189-72206727": 3782,
@@ -3155,6 +4170,11 @@
      "isoformReads": 42307,
      "canonicalReads": 59350,
      "isoformSamples": 163,
+     "psi": {
+      "samples": 163,
+      "low": 0.23062655459301828,
+      "high": 0.5044776119402985
+     },
      "junctionReads": {
       "72200656-72203021": 42307,
       "72203189-72206727": 46771,
@@ -3171,6 +4191,11 @@
      "isoformReads": 120624,
      "canonicalReads": 66534,
      "isoformSamples": 201,
+     "psi": {
+      "samples": 201,
+      "low": 0.34004024144869216,
+      "high": 0.758988015978695
+     },
      "junctionReads": {
       "72200656-72203021": 120624,
       "72203189-72206727": 142541,
@@ -3187,6 +4212,11 @@
      "isoformReads": 114414,
      "canonicalReads": 141015,
      "isoformSamples": 273,
+     "psi": {
+      "samples": 273,
+      "low": 0.19435736677115986,
+      "high": 0.5912698412698413
+     },
      "junctionReads": {
       "72200656-72203021": 114414,
       "72203189-72206727": 136101,
@@ -3203,6 +4233,11 @@
      "isoformReads": 204699,
      "canonicalReads": 32774,
      "isoformSamples": 250,
+     "psi": {
+      "samples": 250,
+      "low": 0.8157056798623064,
+      "high": 0.9057723355815324
+     },
      "junctionReads": {
       "72200656-72203021": 204699,
       "72203189-72206727": 274727,
@@ -3219,6 +4254,11 @@
      "isoformReads": 197102,
      "canonicalReads": 43678,
      "isoformSamples": 285,
+     "psi": {
+      "samples": 285,
+      "low": 0.7664092664092664,
+      "high": 0.8796389167502507
+     },
      "junctionReads": {
       "72200656-72203021": 197102,
       "72203189-72206727": 265431,
@@ -3235,6 +4275,11 @@
      "isoformReads": 236989,
      "canonicalReads": 96718,
      "isoformSamples": 286,
+     "psi": {
+      "samples": 286,
+      "low": 0.5313889192182308,
+      "high": 0.812378120124805
+     },
      "junctionReads": {
       "72200656-72203021": 236989,
       "72203189-72206727": 279215,
@@ -3251,6 +4296,11 @@
      "isoformReads": 232974,
      "canonicalReads": 68588,
      "isoformSamples": 224,
+     "psi": {
+      "samples": 224,
+      "low": 0.6179997153632677,
+      "high": 0.8590949042168554
+     },
      "junctionReads": {
       "72200656-72203021": 232974,
       "72203189-72206727": 279066,
@@ -3267,6 +4317,11 @@
      "isoformReads": 65584,
      "canonicalReads": 65896,
      "isoformSamples": 219,
+     "psi": {
+      "samples": 220,
+      "low": 0.2146021029496993,
+      "high": 0.5913672818421917
+     },
      "junctionReads": {
       "72200656-72203021": 65584,
       "72203189-72206727": 75906,
@@ -3283,6 +4338,11 @@
      "isoformReads": 114585,
      "canonicalReads": 65958,
      "isoformSamples": 221,
+     "psi": {
+      "samples": 221,
+      "low": 0.411214953271028,
+      "high": 0.7311946902654868
+     },
      "junctionReads": {
       "72200656-72203021": 114585,
       "72203189-72206727": 135928,
@@ -3299,6 +4359,11 @@
      "isoformReads": 158861,
      "canonicalReads": 105056,
      "isoformSamples": 262,
+     "psi": {
+      "samples": 262,
+      "low": 0.35423424082859456,
+      "high": 0.713830632442823
+     },
      "junctionReads": {
       "72200656-72203021": 158861,
       "72203189-72206727": 190508,
@@ -3315,6 +4380,11 @@
      "isoformReads": 81996,
      "canonicalReads": 104148,
      "isoformSamples": 221,
+     "psi": {
+      "samples": 221,
+      "low": 0.1846435100548446,
+      "high": 0.5776536312849162
+     },
      "junctionReads": {
       "72200656-72203021": 81996,
       "72203189-72206727": 95231,
@@ -3331,6 +4401,11 @@
      "isoformReads": 18498,
      "canonicalReads": 51388,
      "isoformSamples": 171,
+     "psi": {
+      "samples": 171,
+      "low": 0.12921834558442902,
+      "high": 0.2796825396825397
+     },
      "junctionReads": {
       "72200656-72203021": 18498,
       "72203189-72206727": 22300,
@@ -3347,6 +4422,11 @@
      "isoformReads": 53816,
      "canonicalReads": 67654,
      "isoformSamples": 154,
+     "psi": {
+      "samples": 154,
+      "low": 0.14414359721547676,
+      "high": 0.521876136225912
+     },
      "junctionReads": {
       "72200656-72203021": 53816,
       "72203189-72206727": 62920,
@@ -3363,6 +4443,11 @@
      "isoformReads": 29613,
      "canonicalReads": 189516,
      "isoformSamples": 482,
+     "psi": {
+      "samples": 482,
+      "low": 0.10714285714285714,
+      "high": 0.16612165443869095
+     },
      "junctionReads": {
       "72200656-72203021": 29613,
       "72203189-72206727": 40741,
@@ -3379,6 +4464,11 @@
      "isoformReads": 51671,
      "canonicalReads": 1068871,
      "isoformSamples": 520,
+     "psi": {
+      "samples": 520,
+      "low": 0.036233142037302726,
+      "high": 0.06599466709760828
+     },
      "junctionReads": {
       "72200656-72203021": 51671,
       "72203189-72206727": 75716,
@@ -3395,6 +4485,11 @@
      "isoformReads": 67535,
      "canonicalReads": 636894,
      "isoformSamples": 196,
+     "psi": {
+      "samples": 196,
+      "low": 0.06618273122573826,
+      "high": 0.12085452695829095
+     },
      "junctionReads": {
       "72200656-72203021": 67535,
       "72203189-72206727": 110037,
@@ -3411,6 +4506,11 @@
      "isoformReads": 5618,
      "canonicalReads": 318406,
      "isoformSamples": 201,
+     "psi": {
+      "samples": 203,
+      "low": 0.014303182064461333,
+      "high": 0.01989932778744671
+     },
      "junctionReads": {
       "72200656-72203021": 5618,
       "72203189-72206727": 10373,
@@ -3427,6 +4527,11 @@
      "isoformReads": 561,
      "canonicalReads": 3586,
      "isoformSamples": 9,
+     "psi": {
+      "samples": 9,
+      "low": 0.13768115942028986,
+      "high": 0.21861471861471862
+     },
      "junctionReads": {
       "72200656-72203021": 561,
       "72203189-72206727": 863,
@@ -3443,6 +4548,11 @@
      "isoformReads": 762,
      "canonicalReads": 3854,
      "isoformSamples": 10,
+     "psi": {
+      "samples": 10,
+      "low": 0.1107527549553706,
+      "high": 0.26325703850790727
+     },
      "junctionReads": {
       "72200656-72203021": 762,
       "72203189-72206727": 1105,
@@ -3459,6 +4569,11 @@
      "isoformReads": 55492,
      "canonicalReads": 105856,
      "isoformSamples": 389,
+     "psi": {
+      "samples": 389,
+      "low": 0.31703204047217537,
+      "high": 0.4024640657084189
+     },
      "junctionReads": {
       "72200656-72203021": 55492,
       "72203189-72206727": 69470,
@@ -3475,6 +4590,11 @@
      "isoformReads": 36904,
      "canonicalReads": 186202,
      "isoformSamples": 433,
+     "psi": {
+      "samples": 433,
+      "low": 0.03825136612021858,
+      "high": 0.3047337278106509
+     },
      "junctionReads": {
       "72200656-72203021": 36904,
       "72203189-72206727": 48163,
@@ -3491,6 +4611,11 @@
      "isoformReads": 92831,
      "canonicalReads": 186856,
      "isoformSamples": 399,
+     "psi": {
+      "samples": 399,
+      "low": 0.2952772808586762,
+      "high": 0.38260599875942936
+     },
      "junctionReads": {
       "72200656-72203021": 92831,
       "72203189-72206727": 115984,
@@ -3507,6 +4632,11 @@
      "isoformReads": 22086,
      "canonicalReads": 757366,
      "isoformSamples": 625,
+     "psi": {
+      "samples": 625,
+      "low": 0.015659955257270694,
+      "high": 0.03110419906687403
+     },
      "junctionReads": {
       "72200656-72203021": 22086,
       "72203189-72206727": 31288,
@@ -3523,6 +4653,11 @@
      "isoformReads": 147710,
      "canonicalReads": 272126,
      "isoformSamples": 553,
+     "psi": {
+      "samples": 553,
+      "low": 0.314453125,
+      "high": 0.3993839835728953
+     },
      "junctionReads": {
       "72200656-72203021": 147710,
       "72203189-72206727": 183446,
@@ -3539,6 +4674,11 @@
      "isoformReads": 699,
      "canonicalReads": 3280,
      "isoformSamples": 9,
+     "psi": {
+      "samples": 9,
+      "low": 0.13341804320203304,
+      "high": 0.2054794520547945
+     },
      "junctionReads": {
       "72200656-72203021": 699,
       "72203189-72206727": 884,
@@ -3555,6 +4695,11 @@
      "isoformReads": 287668,
      "canonicalReads": 189570,
      "isoformSamples": 450,
+     "psi": {
+      "samples": 450,
+      "low": 0.541604462772499,
+      "high": 0.6625721400568708
+     },
      "junctionReads": {
       "72200656-72203021": 287668,
       "72203189-72206727": 363532,
@@ -3571,6 +4716,11 @@
      "isoformReads": 316912,
      "canonicalReads": 166441,
      "isoformSamples": 492,
+     "psi": {
+      "samples": 492,
+      "low": 0.5710869565217391,
+      "high": 0.7164326136023371
+     },
      "junctionReads": {
       "72200656-72203021": 316912,
       "72203189-72206727": 389373,
@@ -3587,6 +4737,11 @@
      "isoformReads": 2276,
      "canonicalReads": 76255,
      "isoformSamples": 94,
+     "psi": {
+      "samples": 94,
+      "low": 0.018089675910900334,
+      "high": 0.03066766914251228
+     },
      "junctionReads": {
       "72200656-72203021": 2276,
       "72203189-72206727": 3148,
@@ -3603,6 +4758,11 @@
      "isoformReads": 217,
      "canonicalReads": 4801,
      "isoformSamples": 4,
+     "psi": {
+      "samples": 4,
+      "low": 0.027257846796682333,
+      "high": 0.05879412022958558
+     },
      "junctionReads": {
       "72200656-72203021": 217,
       "72203189-72206727": 237,
@@ -3619,6 +4779,11 @@
      "isoformReads": 896,
      "canonicalReads": 10521,
      "isoformSamples": 200,
+     "psi": {
+      "samples": 226,
+      "low": 0.02698321891685736,
+      "high": 0.125
+     },
      "junctionReads": {
       "72200656-72203021": 896,
       "72203189-72206727": 1307,
@@ -3635,6 +4800,11 @@
      "isoformReads": 39016,
      "canonicalReads": 349413,
      "isoformSamples": 655,
+     "psi": {
+      "samples": 655,
+      "low": 0.07889796456096436,
+      "high": 0.13051684088269455
+     },
      "junctionReads": {
       "72200656-72203021": 39016,
       "72203189-72206727": 58529,
@@ -3651,6 +4821,11 @@
      "isoformReads": 23944,
      "canonicalReads": 124383,
      "isoformSamples": 178,
+     "psi": {
+      "samples": 178,
+      "low": 0.042478281853281855,
+      "high": 0.09544483495279443
+     },
      "junctionReads": {
       "72200656-72203021": 23944,
       "72203189-72206727": 31443,
@@ -3667,6 +4842,11 @@
      "isoformReads": 1586722,
      "canonicalReads": 88816,
      "isoformSamples": 881,
+     "psi": {
+      "samples": 881,
+      "low": 0.9270341207349081,
+      "high": 0.9636363636363636
+     },
      "junctionReads": {
       "72200656-72203021": 1586722,
       "72203189-72206727": 2057669,
@@ -3683,6 +4863,11 @@
      "isoformReads": 68810,
      "canonicalReads": 272087,
      "isoformSamples": 659,
+     "psi": {
+      "samples": 659,
+      "low": 0.16902311484146015,
+      "high": 0.22074809379945332
+     },
      "junctionReads": {
       "72200656-72203021": 68810,
       "72203189-72206727": 92798,
@@ -3699,6 +4884,11 @@
      "isoformReads": 11812,
      "canonicalReads": 57293,
      "isoformSamples": 195,
+     "psi": {
+      "samples": 195,
+      "low": 0.1375723365904563,
+      "high": 0.19610315729591354
+     },
      "junctionReads": {
       "72200656-72203021": 11812,
       "72203189-72206727": 17005,
@@ -3715,6 +4905,11 @@
      "isoformReads": 3149,
      "canonicalReads": 55105,
      "isoformSamples": 349,
+     "psi": {
+      "samples": 360,
+      "low": 0.025319460379000673,
+      "high": 0.06164057181756297
+     },
      "junctionReads": {
       "72200656-72203021": 3149,
       "72203189-72206727": 4319,
@@ -3731,6 +4926,11 @@
      "isoformReads": 29932,
      "canonicalReads": 133919,
      "isoformSamples": 301,
+     "psi": {
+      "samples": 301,
+      "low": 0.14432989690721648,
+      "high": 0.21666666666666667
+     },
      "junctionReads": {
       "72200656-72203021": 29932,
       "72203189-72206727": 36384,
@@ -3747,6 +4947,11 @@
      "isoformReads": 26618,
      "canonicalReads": 127971,
      "isoformSamples": 263,
+     "psi": {
+      "samples": 263,
+      "low": 0.08854419813613407,
+      "high": 0.1936846375766318
+     },
      "junctionReads": {
       "72200656-72203021": 26618,
       "72203189-72206727": 33496,
@@ -3763,6 +4968,11 @@
      "isoformReads": 31506,
      "canonicalReads": 400260,
      "isoformSamples": 639,
+     "psi": {
+      "samples": 639,
+      "low": 0.05610270795729912,
+      "high": 0.08623038038251443
+     },
      "junctionReads": {
       "72200656-72203021": 31506,
       "72203189-72206727": 46306,
@@ -3779,6 +4989,11 @@
      "isoformReads": 51324,
      "canonicalReads": 558875,
      "isoformSamples": 781,
+     "psi": {
+      "samples": 781,
+      "low": 0.057722308892355696,
+      "high": 0.09406657018813314
+     },
      "junctionReads": {
       "72200656-72203021": 51324,
       "72203189-72206727": 73709,
@@ -3795,6 +5010,11 @@
      "isoformReads": 10387,
      "canonicalReads": 84699,
      "isoformSamples": 193,
+     "psi": {
+      "samples": 193,
+      "low": 0.04198473282442748,
+      "high": 0.14736842105263157
+     },
      "junctionReads": {
       "72200656-72203021": 10387,
       "72203189-72206727": 14612,
@@ -3811,6 +5031,11 @@
      "isoformReads": 6276,
      "canonicalReads": 133626,
      "isoformSamples": 255,
+     "psi": {
+      "samples": 255,
+      "low": 0.03494297706363675,
+      "high": 0.0556088718276818
+     },
      "junctionReads": {
       "72200656-72203021": 6276,
       "72203189-72206727": 9749,
@@ -3827,6 +5052,11 @@
      "isoformReads": 21951,
      "canonicalReads": 138378,
      "isoformSamples": 384,
+     "psi": {
+      "samples": 384,
+      "low": 0.02812063502878752,
+      "high": 0.22476520856248414
+     },
      "junctionReads": {
       "72200656-72203021": 21951,
       "72203189-72206727": 28774,
@@ -3843,6 +5073,11 @@
      "isoformReads": 121915,
      "canonicalReads": 145498,
      "isoformSamples": 410,
+     "psi": {
+      "samples": 410,
+      "low": 0.35446746922878924,
+      "high": 0.5637302806086835
+     },
      "junctionReads": {
       "72200656-72203021": 121915,
       "72203189-72206727": 159338,
@@ -3859,6 +5094,11 @@
      "isoformReads": 20069,
      "canonicalReads": 286319,
      "isoformSamples": 705,
+     "psi": {
+      "samples": 706,
+      "low": 0.038636033681765394,
+      "high": 0.07829276288828785
+     },
      "junctionReads": {
       "72200656-72203021": 20069,
       "72203189-72206727": 27077,
@@ -3875,6 +5115,11 @@
      "isoformReads": 13632,
      "canonicalReads": 53463,
      "isoformSamples": 159,
+     "psi": {
+      "samples": 159,
+      "low": 0.1740904274108089,
+      "high": 0.23827698546103593
+     },
      "junctionReads": {
       "72200656-72203021": 13632,
       "72203189-72206727": 18829,
@@ -3891,6 +5136,11 @@
      "isoformReads": 13810,
      "canonicalReads": 125236,
      "isoformSamples": 173,
+     "psi": {
+      "samples": 173,
+      "low": 0.0431578947368421,
+      "high": 0.16452991452991453
+     },
      "junctionReads": {
       "72200656-72203021": 13810,
       "72203189-72206727": 18727,
@@ -3907,6 +5157,11 @@
      "isoformReads": 28758,
      "canonicalReads": 647470,
      "isoformSamples": 852,
+     "psi": {
+      "samples": 852,
+      "low": 0.019817576191513867,
+      "high": 0.07507180964866761
+     },
      "junctionReads": {
       "72200656-72203021": 28758,
       "72203189-72206727": 61864,
