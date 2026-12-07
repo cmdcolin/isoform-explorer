@@ -4,7 +4,8 @@ date: '2026-11-16'
 order: 4
 description:
   'Pyruvate kinase M1 and M2 differ by which of two PKM exons their mRNA
-  includes. The 45 residues the exons encode sit where the four subunits meet,
+  includes. The 45 residues the exons encode sit where the two halves of the
+  tetramer meet,
   beside the pocket for fructose 1,6-bisphosphate.'
 hero: './heroes/tetramer.jpg'
 heroAlt:
@@ -52,17 +53,19 @@ residue present. The features in the replaced stretch are listed all the same, a
 of them is part of the binding site for fructose 1,6-bisphosphate (FBP), M2's
 allosteric activator.
 
-According to UniProt's note on M1, it is active by itself, with no need for
-FBP, and it replaces M2 in adult tissues after birth.
+UniProt's note on M1 reads: "Pyruvate kinase isoform expressed in adult
+tissues, which replaces isoform M2 after birth. In contrast to isoform M2, has
+high pyruvate kinase activity by itself and does not require allosteric
+activation by D-fructose 1,6-bisphosphate (FBP) for activity."
 
 ## Where the stretch sits
 
 The drawing above is the crystal structure of M2 bound to FBP
 ([PDB 3BJF](https://www.rcsb.org/structure/3BJF),
-[Christofk et al., 2008](https://doi.org/10.1038/nature06667)), four subunits in
+[Christofk et al., 2008a](https://doi.org/10.1038/nature06667)), four subunits in
 four pale colours, with residues {swapStart}–{swapEnd} of each in orange and FBP
-in blue. The orange stretches meet down the middle, where one pair of subunits
-holds onto the other, and FBP binds where each stretch ends, at residues
+in blue. The orange stretches meet down the middle, where the two halves of the
+tetramer meet, and FBP binds where each stretch ends, at residues
 432–437. UniProt annotates residues {swapStart}–{swapEnd} as an intersubunit
 contact.
 
@@ -105,13 +108,16 @@ Counting only the junctions into exon 11, the reads from M1's exon make up{' '}
 {tissueShare(e, 'Muscle - Skeletal')} of those in skeletal muscle,{' '}
 {tissueShare(e, 'Brain - Cerebellar Hemisphere')} in cerebellar hemisphere and{' '}
 {tissueShare(e, 'Heart - Left Ventricle')} in heart left ventricle, against{' '}
-{tissueShare(e, 'Liver')} in liver and {tissueShare(e, 'Whole Blood')}
-in whole blood. M2 is the form proliferating and tumour cells use
-([Christofk et al., 2008](https://doi.org/10.1038/nature06734)).
+{tissueShare(e, 'Liver')} in liver and{' '}
+{tissueShare(e, 'Cells - Leukemia cell line (CML)')} in the leukemia cell line.
+Across GTEx, M1 has most of the reads only in skeletal muscle, heart and brain,
+though UniProt's note calls it the adult form. M2 is the form proliferating and
+tumour cells use
+([Christofk et al., 2008b](https://doi.org/10.1038/nature06734)).
 
 GTEx's transcript TPM gives M1's transcripts at most {largestTpmShare(e)} of the
-gene in any tissue, skeletal muscle included. NDUFC2 isoform 4 failed the other
-way, rare by its junction and a third of the gene by TPM;
+gene in any tissue, skeletal muscle included. TPM misleads on NDUFC2 isoform 4
+in the opposite direction, rare by its junction and a third of the gene by TPM;
 [Exploring tissue-specific splicing](../2026-11-16-where-isoforms-are-made/) explains the
 junction count.
 

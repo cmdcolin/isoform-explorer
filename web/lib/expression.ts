@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 
-import type { Junctions } from '../../src/expression.ts'
+import { type Junctions, MIN_SAMPLE_READS } from '../../src/expression.ts'
 import { esc } from './html.ts'
 import {
   type TissueShare,
@@ -41,7 +41,7 @@ const expression: Expression = JSON.parse(
   ),
 )
 
-export { MIN_SAMPLE_READS } from '../../src/expression.ts'
+export { MIN_SAMPLE_READS }
 
 export const FETCHED = expression.fetched
 
@@ -75,6 +75,11 @@ export function tissueShare(c: ExpressionCase, name: string) {
   return value === null ? 'no reads' : percent(value)
 }
 
+export function tissueTpmShare(c: ExpressionCase, name: string) {
+  const value = c.tissues.find(t => t.tissue === name)?.tpmShare
+  return value === undefined || value === null ? 'not in GTEx' : percent(value)
+}
+
 export function shareTable(c: ExpressionCase, names: Map<string, string>) {
   const rows = tissuesNamed(c, [...names.keys()])
     .map(t => {
@@ -82,5 +87,5 @@ export function shareTable(c: ExpressionCase, names: Map<string, string>) {
       return `<tr><td>${esc(names.get(t.tissue) ?? t.tissue)}</td><td>${t.isoformReads.toLocaleString()}</td><td>${t.canonicalReads.toLocaleString()}</td><td>${value === null ? '–' : percent(value)}</td><td>${t.psi ? psiRange(t.psi) : '–'}</td><td>${t.tpmShare === null ? '–' : percent(t.tpmShare)}</td></tr>`
     })
     .join('')
-  return `<div class="table-wrap"><table class="share-table"><caption>${esc(c.gene)} ${esc(c.isoform)} in GTEx v8, by tissue</caption><thead><tr><th>Tissue</th><th>Isoform junction reads</th><th>Canonical junction reads</th><th>Junction share</th><th>Middle half of samples</th><th>TPM share</th></tr></thead><tbody>${rows}</tbody></table></div>`
+  return `<div class="table-wrap"><table class="share-table"><caption>${esc(c.gene)} ${esc(c.isoform)} in GTEx v8, by tissue. The middle half of samples runs from the 25th to the 75th percentile of the junction share in single samples with at least ${MIN_SAMPLE_READS} reads at the splice site.</caption><thead><tr><th>Tissue</th><th>Isoform junction reads</th><th>Canonical junction reads</th><th>Junction share</th><th>Middle half of samples</th><th>TPM share</th></tr></thead><tbody>${rows}</tbody></table></div>`
 }

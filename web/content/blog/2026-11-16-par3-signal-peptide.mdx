@@ -72,14 +72,14 @@ GTEx v8's transcript TPM gives {s.isoform.transcripts.ensembl[0]} a median of 0
 in every tissue. Reads across the junction from the isoform's earlier splice
 site still make up {share(e)} of the reads into exon 2 across GTEx,
 from {tissueShare(e, 'Heart - Left Ventricle')} in heart left ventricle to{' '}
-{tissueShare(e, 'Nerve - Tibial')} in tibial nerve, with no tissue standing out.
+{tissueShare(e, 'Nerve - Tibial')} in tibial nerve among tissues with at least
+200 reads at the splice site, with no tissue standing out.
 [Exploring tissue-specific splicing](../2026-11-16-where-isoforms-are-made/) explains the
 count.
 
 The sashimi plot below draws both junctions into exon 2 in three tissues: the
 canonical one above the exons, from the end of exon 1, and isoform 2's below,
-from 130 bases earlier. The 130 bases isoform 2 leaves out hold the canonical
-start codon and the signal peptide, so its first start codon is in exon 2.
+from 130 bases earlier.
 
 <Html
   html={sashimiFigure(gene('F2RL2'), e, {
