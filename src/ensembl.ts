@@ -399,7 +399,7 @@ export async function codingTranscripts() {
           .includes(READTHROUGH),
       })
     } else if (transcript && gene && typed?.type === CODING && typed.complete) {
-      found.get(gene)?.push(transcript) ?? found.set(gene, [transcript])
+      found.set(gene, [...(found.get(gene) ?? []), transcript])
     }
   }
   const coding = new Map(

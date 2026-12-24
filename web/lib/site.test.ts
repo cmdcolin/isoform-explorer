@@ -17,7 +17,7 @@ test('a gene link lands on the page, or on one isoform section of it', () => {
 test('outside links name our JBrowse config and the sibling gene search', () => {
   expect(JBROWSE).toMatch(/^https:\/\/jbrowse\.org\/code\/jb2\/main\/\?config=/)
   expect(decodeURIComponent(JBROWSE)).toContain(
-    `${href('jbrowse/config.json')}`,
+    href('jbrowse/config.json'),
   )
   expect(interfaceExplorerHref('TP53')).toBe(
     'https://cmdcolin.github.io/interface-explorer/genes/?q=TP53',

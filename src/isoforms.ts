@@ -810,20 +810,17 @@ export function lookups(genes: GeneRecord[]) {
       }
       for (const transcript of [
         ...isoform.transcripts.refseq,
-        ...(isoform.transcripts.refseqProteins ?? []),
+        ...isoform.transcripts.refseqProteins,
       ]) {
         addTo(refseq, unversioned(transcript), target)
       }
     }
-    for (const id of [
-      ...(gene.ensemblGenes ?? []),
-      ...(gene.unmapped?.ensembl ?? []),
-    ]) {
+    for (const id of [...gene.ensemblGenes, ...gene.unmapped.ensembl]) {
       addTo(ensembl, unversioned(id), gene.page)
     }
     for (const id of [
-      ...(gene.unmapped?.refseq ?? []),
-      ...(gene.unmapped?.refseqProteins ?? []),
+      ...gene.unmapped.refseq,
+      ...gene.unmapped.refseqProteins,
     ]) {
       addTo(refseq, unversioned(id), gene.page)
     }

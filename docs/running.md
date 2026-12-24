@@ -121,5 +121,7 @@ static files), with the base path `/isoform-explorer/`.
   `web/content/blog/data/<name>-transcripts.json`.
 - `pnpm check-links`: after a build, checks that every internal link in `dist/`
   points at a file that exists.
+- `pnpm lint`: oxlint, configured in `.oxlintrc.json`. Read the diff after a
+  `--fix`: its type-aware fixes can change behaviour.
 - `pnpm test` and `pnpm typecheck`: unit tests (Vitest) and type checks of the
   pipeline and the site.
