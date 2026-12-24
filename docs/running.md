@@ -17,7 +17,9 @@ committed). `pnpm all` runs the first two in order.
   (ipSAE threshold in `src/interfaces.ts`) and writes `out/interfaces.json`;
   `--api-only` stops there. It then downloads the structure (CIF) of each
   complex it has not cached, one at a time, to find the residues within contact
-  distance of the partner. Pass accessions to run only those.
+  distance of the partner. Pass accessions to run only those; they are merged
+  into the existing `out/interfaces.json`. If a protein fails, the step exits
+  non-zero, so `pnpm all` stops there.
 - `pnpm isoforms [workers] [accessions…]`: the isoform data. Downloads UniProt's
   reviewed human entries with alternative products, rebuilds each isoform's
   sequence from UniProt's alternative-sequence edits, places what each one lacks
@@ -35,8 +37,10 @@ committed). `pnpm all` runs the first two in order.
   Exons row; one transcript per isoform, the one closest to the canonical's, is
   drawn in the gene view. Writes `site/data/genes/`, `index.json`, `totals.json`
   and the search maps in `site/data/search/`. With accessions it rewrites only
-  those gene files, not the totals. It ends by saying how many proteins' model
-  lists and how many models' pLDDT are still pending.
+  those gene files, not the totals. A full run in which any protein fails writes
+  nothing to `site/data/` and exits non-zero, and so does one without
+  `out/interfaces.json`. It ends by saying how many proteins' model lists and
+  how many models' pLDDT are still pending; those do not count as failures.
 - `pnpm proteome`: downloads AlphaFold DB's human proteome archive (a single
   large tar, fetched in eight resumable parts into `data/proteome/`) and
   extracts the pLDDT of every canonical full-length model the site needs,

@@ -1,7 +1,7 @@
 import { existsSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
 
-import { getJson } from './cache.ts'
+import { ALPHAFOLD_ABSENT, getJson } from './cache.ts'
 import {
   list,
   number,
@@ -289,8 +289,7 @@ function fullModels(accession: string) {
     `https://alphafold.ebi.ac.uk/api/prediction/${accession}`,
     monomerPath(accession),
     {},
-    data => data,
-    MONOMER_ATTEMPTS,
+    { attempts: MONOMER_ATTEMPTS, absent: ALPHAFOLD_ABSENT },
   ).then(modelsIn)
 }
 
@@ -865,9 +864,47 @@ export function hasAlternative(entry: UniProtEntry) {
   return [...editsByIsoform(entry).values()].some(info => !info.displayed)
 }
 
+/**
+ * Writes the gene files, and for a full run the index, totals and search maps.
+ * A full run replaces the whole of `genes/`, so one that lost proteins leaves
+ * the published data alone. Returns whether it wrote anything.
+ */
+export function publish(
+  genes: GeneRecord[],
+  { subset, failed }: { subset: boolean; failed: number },
+  siteData = SITE_DATA,
+) {
+  const complete = failed === 0 && genes.length > 0
+  if (!subset && complete) {
+    rmSync(join(siteData, 'genes'), { recursive: true, force: true })
+  }
+  if (subset || complete) {
+    for (const gene of genes) {
+      writeJson(join(siteData, 'genes', `${gene.page}.json`), gene)
+    }
+  }
+  if (!subset && complete) {
+    writeJson(
+      join(siteData, 'index.json'),
+      genes.map(indexRow).sort((a, b) => compareText(a.page, b.page)),
+    )
+    writeJson(join(siteData, 'totals.json'), totals(genes), 2)
+    const found = lookups(genes)
+    for (const kind of ['genes', 'accessions', 'ensembl', 'refseq'] as const) {
+      writeJson(join(siteData, SEARCH[kind]), found[kind])
+    }
+  }
+  return complete || (subset && genes.length > 0)
+}
+
 async function main(workers = '8', ...accessions: string[]) {
   const entries = (await isoformEntries()).filter(hasAlternative)
   const interfaces = readInterfaces()
+  if (interfaces.size === 0) {
+    throw new Error(
+      `no partner interfaces in ${join(OUT, 'interfaces.json')}: run pnpm interfaces first, or every gene is written without them`,
+    )
+  }
   const pages = pageNames(entries)
   const wanted = entries.filter(
     e => accessions.length === 0 || accessions.includes(accessionOf(e)),
@@ -907,30 +944,22 @@ async function main(workers = '8', ...accessions: string[]) {
       }
     })
   ).filter(gene => gene !== undefined)
-  if (accessions.length === 0) {
-    rmSync(join(SITE_DATA, 'genes'), { recursive: true, force: true })
+  const published = publish(genes, {
+    subset: accessions.length > 0,
+    failed: failed.length,
+  })
+  console.log(JSON.stringify(totals(genes)))
+  if (failed.length > 0) {
+    console.log(`${failed.length} proteins failed: ${failed.join(' ')}`)
   }
-  for (const gene of genes) {
-    writeJson(join(SITE_DATA, 'genes', `${gene.page}.json`), gene)
-  }
-  const summary = totals(genes)
-  if (accessions.length === 0 && failed.length === 0) {
-    writeJson(
-      join(SITE_DATA, 'index.json'),
-      genes.map(indexRow).sort((a, b) => compareText(a.page, b.page)),
-    )
-    writeJson(join(SITE_DATA, 'totals.json'), summary, 2)
-    const found = lookups(genes)
-    for (const kind of ['genes', 'accessions', 'ensembl', 'refseq'] as const) {
-      writeJson(join(SITE_DATA, SEARCH[kind]), found[kind])
-    }
-  }
-  console.log(JSON.stringify(summary))
   console.log(
-    failed.length > 0
-      ? `${failed.length} proteins failed: ${failed.join(' ')}`
-      : `${genes.length} proteins written`,
+    published
+      ? `${genes.length} proteins written`
+      : `nothing written: ${SITE_DATA} is as it was`,
   )
+  if (failed.length > 0 || !published) {
+    process.exitCode = 1
+  }
   console.log(
     `AlphaFold DB pending: ${alphaFold.pendingProteins.size} proteins' model lists (rerun), ${alphaFold.pendingModels.size} models' pLDDT (pnpm plddt)`,
   )

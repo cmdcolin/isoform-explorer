@@ -82,3 +82,22 @@ test('an absent file is listed as missing and repeated errors as failed, neither
   expect(outcome.failed.map(d => d.url)).toEqual(['b'])
   expect(files.map(d => existsSync(d.path))).toEqual([false, false, true])
 })
+
+test('a body cut off halfway is fetched again', async () => {
+  const files = downloads('a')
+  const cutOff = new Response(
+    new ReadableStream({
+      start: controller => controller.error(new Error('socket hang up')),
+    }),
+  )
+  const responses = [cutOff, new Response('cif a')]
+  const outcome = await trickle(
+    files,
+    PACE,
+    () => undefined,
+    async () => responses.shift(),
+    async () => undefined,
+  )
+  expect(outcome.failed).toEqual([])
+  expect(existsSync(files[0]?.path ?? '')).toBe(true)
+})

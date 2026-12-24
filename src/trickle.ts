@@ -53,11 +53,11 @@ export async function trickle(
     let errors = 0
     while (!settled && !stalled()) {
       const response = await get(download.url)
-      if (response?.ok) {
-        writeAtomically(
-          download.path,
-          gzipSync(new Uint8Array(await response.arrayBuffer())),
-        )
+      const body = response?.ok
+        ? await response.arrayBuffer().catch(() => undefined)
+        : undefined
+      if (body) {
+        writeAtomically(download.path, gzipSync(new Uint8Array(body)))
         settled = true
         refusedInARow = 0
         batch.push(download)

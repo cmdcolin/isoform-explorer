@@ -2,10 +2,10 @@ import { existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { setTimeout as sleep } from 'node:timers/promises'
 
-import { getJson, getText } from './cache.ts'
+import { ALPHAFOLD_ABSENT, getJson, getText } from './cache.ts'
 import { withinDistance } from './contacts.ts'
 import type { Point } from './contacts.ts'
-import { number, records, text, writeJson } from './json.ts'
+import { number, readJson, record, records, text, writeJson } from './json.ts'
 import { DATA, OUT } from './paths.ts'
 import {
   accessionOf,
@@ -176,6 +176,8 @@ async function complexInterface(
     await getJson(
       `${ALPHAFOLD_API}/prediction/${entity}`,
       join(DATA, 'models', `${entity}.json`),
+      {},
+      { absent: ALPHAFOLD_ABSENT },
     ),
   )
   const own = chains.find(chain => chain.uniprotAccession === accession)
@@ -218,6 +220,8 @@ async function proteinInterfaces(
     await getJson(
       `${ALPHAFOLD_API}/complex/${accession}`,
       join(DATA, 'complexes', `${accession}.json`),
+      {},
+      { absent: ALPHAFOLD_ABSENT },
     ),
   )
   const measured = []
@@ -304,7 +308,24 @@ interface FileServer {
   failed: Download[]
 }
 
-function writeOutputs(results: Result[], files: FileServer) {
+type Interfaces = Record<string, Record<string, number[]>>
+
+// A run over named accessions patches the file: every protein it did not
+// measure, because it was not asked to or because it failed, keeps its entry.
+export function mergedInterfaces(
+  previous: Record<string, unknown>,
+  done: { accession: string; interfaces: Interfaces[string] }[],
+) {
+  const measured = new Map(done.map(r => [r.accession, r.interfaces]))
+  return Object.fromEntries(
+    Object.entries({ ...previous, ...Object.fromEntries(measured) }).filter(
+      ([accession]) =>
+        Object.keys(measured.get(accession) ?? { kept: [] }).length > 0,
+    ),
+  )
+}
+
+function writeOutputs(results: Result[], files: FileServer, subset: boolean) {
   const done = results.flatMap(r => ('error' in r ? [] : [r]))
   const confident = done.filter(r => Object.keys(r.interfaces).length > 0)
   const missing = new Set(files.missing.map(d => d.path))
@@ -326,10 +347,9 @@ function writeOutputs(results: Result[], files: FileServer) {
     },
     failures: results.flatMap(r => ('error' in r ? [r] : [])),
   }
-  writeJson(
-    join(OUT, 'interfaces.json'),
-    Object.fromEntries(confident.map(r => [r.accession, r.interfaces])),
-  )
+  const path = join(OUT, 'interfaces.json')
+  const previous = subset && existsSync(path) ? record(readJson(path)) : {}
+  writeJson(path, mergedInterfaces(previous, done))
   writeJson(join(OUT, 'interfaces_summary.json'), summary, 2)
   console.log(
     `${summary.checked} proteins checked, ${summary.withComplex} with a complex, ${summary.withConfidentInterface} with a confident interface (${summary.partners} partners), ${summary.pendingProteins} waiting on ${summary.pendingCifs} CIFs, ${summary.failures.length} failed`,
@@ -345,6 +365,7 @@ export async function main(args: string[] = []) {
     .filter(hasAlternativeIsoform)
     .map(accessionOf)
     .filter(accession => !only.length || only.includes(accession))
+  const subset = only.length > 0
   const first = await run(accessions, byChecksum)
   let results = replaced(
     first,
@@ -353,7 +374,7 @@ export async function main(args: string[] = []) {
       byChecksum,
     ),
   )
-  writeOutputs(results, { stage: 'api', missing: [], failed: [] })
+  writeOutputs(results, { stage: 'api', missing: [], failed: [] }, subset)
   if (!args.includes('--api-only')) {
     const downloads = [
       ...new Map(
@@ -385,21 +406,28 @@ export async function main(args: string[] = []) {
         console.log(
           `${fetched}/${downloads.length} CIFs, one every ${pause / 1000} s, ${((Date.now() - started) / 60_000).toFixed(1)} min`,
         )
-        writeOutputs(results, {
-          stage: 'trickle',
-          pause,
-          missing: [],
-          failed: [],
-        })
+        writeOutputs(
+          results,
+          { stage: 'trickle', pause, missing: [], failed: [] },
+          subset,
+        )
       },
     )
-    writeOutputs(results, {
-      stage: outcome.stalled ? 'stalled' : 'done',
-      pause: outcome.pause,
-      throttles: outcome.throttles,
-      missing: outcome.missing,
-      failed: outcome.failed,
-    })
+    writeOutputs(
+      results,
+      {
+        stage: outcome.stalled ? 'stalled' : 'done',
+        pause: outcome.pause,
+        throttles: outcome.throttles,
+        missing: outcome.missing,
+        failed: outcome.failed,
+      },
+      subset,
+    )
+  }
+  if (results.some(r => 'error' in r)) {
+    // Stops `pnpm all` before it publishes these proteins without interfaces.
+    process.exitCode = 1
   }
 }
 

@@ -6,6 +6,7 @@ import {
   confidentComplexes,
   confidentInterfaces,
   interfaceResidues,
+  mergedInterfaces,
   partnerIdentity,
 } from './interfaces.ts'
 
@@ -149,4 +150,15 @@ test('bounded map keeps input order', async () => {
     ),
   ).toEqual([30, 10, 20])
   expect(done).toEqual([1, 2, 3])
+})
+
+test('a subset run keeps the interfaces it did not measure', () => {
+  const previous = { P1: { A: [1] }, P2: { B: [2] }, P3: { C: [3] } }
+  expect(
+    mergedInterfaces(previous, [
+      { accession: 'P2', interfaces: { B: [2, 3] } },
+      { accession: 'P3', interfaces: {} },
+      { accession: 'P4', interfaces: { D: [4] } },
+    ]),
+  ).toEqual({ P1: { A: [1] }, P2: { B: [2, 3] }, P4: { D: [4] } })
 })

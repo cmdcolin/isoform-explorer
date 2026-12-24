@@ -56,8 +56,10 @@ async function main(pauseSeconds = DEFAULT_PAUSE_SECONDS) {
         model.plddtDocUrl,
         plddtPath(model.entryId),
         {},
-        doc => roundedScores(record(doc).confidenceScore),
-        1,
+        {
+          keep: doc => roundedScores(record(doc).confidenceScore),
+          attempts: 1,
+        },
       ).then(
         () => true,
         (error: unknown) => {

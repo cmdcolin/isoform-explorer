@@ -14,6 +14,7 @@ export async function reviewedHuman() {
     'https://rest.uniprot.org/uniprotkb/stream',
     join(DATA, 'uniprot_reviewed_human.json'),
     { query: REVIEWED_HUMAN, fields: FIELDS, format: 'json' },
+    { absent: [] },
   )
   return records(record(stream).results)
 }

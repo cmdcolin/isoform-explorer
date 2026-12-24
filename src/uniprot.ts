@@ -75,7 +75,7 @@ async function stream(query: string, fields: string, path: string) {
     'https://rest.uniprot.org/uniprotkb/stream',
     path,
     { query, fields, format: 'json' },
-    withoutEvidence,
+    { keep: withoutEvidence, absent: [] },
   )
   return records(record(results).results)
 }

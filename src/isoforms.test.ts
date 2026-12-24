@@ -1,4 +1,4 @@
-import { mkdtempSync, writeFileSync } from 'node:fs'
+import { existsSync, mkdtempSync, readdirSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 
@@ -20,6 +20,7 @@ import {
   lookups,
   mergedEdits,
   pageNames,
+  publish,
   readInterfaces,
   segments,
   SWAP_SHARE,
@@ -744,5 +745,40 @@ describe('decayOf', () => {
 
   it('says nothing for an isoform without Ensembl transcripts', () => {
     expect(decayOf([], types)).toEqual({ decay: [], onlyDecay: false })
+  })
+})
+
+describe('publish', () => {
+  const published = () => {
+    const site = mkdtempSync(join(tmpdir(), 'site-'))
+    publish(
+      [gene({ page: 'G1' }), gene({ page: 'G2', accession: 'P2' })],
+      { subset: false, failed: 0 },
+      site,
+    )
+    return site
+  }
+  const files = (site: string) => readdirSync(join(site, 'genes')).sort()
+
+  it('replaces every gene file on a complete run', () => {
+    const site = published()
+    expect(files(site)).toEqual(['G1.json', 'G2.json'])
+    expect(publish([gene({})], { subset: false, failed: 0 }, site)).toBe(true)
+    expect(files(site)).toEqual(['G1.json'])
+    expect(existsSync(join(site, 'index.json'))).toBe(true)
+  })
+
+  it('leaves the site alone when a full run lost proteins or found none', () => {
+    const site = published()
+    expect(publish([gene({})], { subset: false, failed: 1 }, site)).toBe(false)
+    expect(publish([], { subset: false, failed: 0 }, site)).toBe(false)
+    expect(files(site)).toEqual(['G1.json', 'G2.json'])
+  })
+
+  it('adds to the gene files on a subset run', () => {
+    const site = published()
+    const g3 = gene({ page: 'G3', accession: 'P3' })
+    expect(publish([g3], { subset: true, failed: 1 }, site)).toBe(true)
+    expect(files(site)).toEqual(['G1.json', 'G2.json', 'G3.json'])
   })
 })
